@@ -2,6 +2,27 @@
 
 用一段桌面视频，逐步看懂抽帧、深度估计、物体网格、物理准备和仿真组装。初次学习可以先看第 1b、2、3、5、7、10、14 阶段，再回来看坐标和物理细节。阶段页面大多来自 Fruits 的实际运行，补充说明页会标注跳过的阶段和替代流程。
 
+## 从视频到仿真的关键画面
+
+| [1b · 从视频抽帧](stages/01-frames/index.html) | [2 · 估计深度](stages/02-depth/index.html) |
+|---|---|
+| ![参考画面，桌面上有四种水果和两个托盘](stages/02-depth/preview/11-rgb.png) | ![同一画面的 DA3 深度图，紫色近，黄色远](stages/02-depth/preview/11-depth.png) |
+| 这张画面对应 15 张输入帧中的第 11 个索引，后续被选为参考帧。 | 同一视角的深度图，用颜色表示各像素离相机的远近。 |
+| **[3 · 圈出桌面](stages/03-reference/index.html)** | **[5 · 移除物体并补画桌面](stages/05-decomposition/index.html)** |
+| ![SAM3 在参考帧上的桌面遮罩叠加图](stages/03-reference/mask-review/overlays/idx11_frame_0331_desk_m01_cover76.30pct_conf0.8203_pass.png) | ![FLUX 补画后的桌面，水果和托盘已移除](stages/05-decomposition/flux-stage5/06-after.png) |
+| 彩色叠加显示 SAM3 圈出的桌面区域。 | 移除六件物体后，FLUX 在遮罩内补上木纹。 |
+
+### 从照片生成物体网格
+
+![第 7 阶段查看器，从左到右是梨的透明照片、灰色几何网格和带纹理网格](readme-assets/mesh-preview.png)
+
+从左到右是用于建模的透明照片、只显示形状的灰模，以及带颜色和材质的三维网格。[查看第 7 阶段交互模型](stages/07-meshes/index.html)
+
+| [14 · 在 Isaac Sim 6.1 中组装](stages/14-simulation/index.html) | [2 · DA3 高斯对照](stages/14-simulation/index.html#da3-gaussian) |
+|---|---|
+| ![Isaac Sim 6.1 俯视图，六件独立资产和 Panda 机械臂放在支撑面上](stages/14-simulation/isaac61/03_overhead.png) | ![DA3 高斯在参考相机视角下的渲染，保留了原来的桌面和物体](stages/14-simulation/gaussian/gaussian_same_view.png) |
+| 仿真场景用独立资产摆放六件物体，图中使用临时支撑面。 | 高斯保留了原画面中的桌面和六件物体，供观察换视角后的外观。 |
+
 ## 打开方式
 
 下载或克隆后进入本目录，直接打开 [展示目录](index.html)。也可以用 Python 启动本地静态服务。
