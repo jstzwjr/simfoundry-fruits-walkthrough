@@ -1,0 +1,137 @@
+{
+  "referenceFrame": 11,
+  "depthShape": [
+    252,
+    448
+  ],
+  "colorRangeM": [
+    0.7302879989147186,
+    1.435410392284393
+  ],
+  "rgbStrategy": "Rerun SAM3 and local masked composition with the saved GPT background",
+  "depthFill": "DA3 directly fills holes; desk plane rerun for comparison",
+  "priorDepthAnythingEnabled": false,
+  "holeRule": "Resize SAM3 mask with nearest neighbor, then dilate five times with 3x3 kernel",
+  "rounds": [
+    {
+      "round": 1,
+      "object": "梨",
+      "prompt": "yellow pear",
+      "score": 0.953125,
+      "maskPixels": 12297,
+      "holePixels": 2578,
+      "bbox_xyxy": [
+        664,
+        494,
+        783,
+        647
+      ],
+      "prefix": "da3-only/01",
+      "holeMedianDa3M": 0.7597928047180176,
+      "holeMedianPlaneM": 0.8075401186943054,
+      "holePlaneDeltaMedianAbsM": 0.0446225106716156,
+      "unchangedOutsideHole": true,
+      "matchesPreviousRgbAndMaskPng": true
+    },
+    {
+      "round": 2,
+      "object": "香蕉",
+      "prompt": "yellow banana",
+      "score": 0.9609375,
+      "maskPixels": 11570,
+      "holePixels": 2915,
+      "bbox_xyxy": [
+        428,
+        357,
+        548,
+        576
+      ],
+      "prefix": "da3-only/02",
+      "holeMedianDa3M": 0.8954089879989624,
+      "holeMedianPlaneM": 0.897827684879303,
+      "holePlaneDeltaMedianAbsM": 0.0047348737716674805,
+      "unchangedOutsideHole": true,
+      "matchesPreviousRgbAndMaskPng": true
+    },
+    {
+      "round": 3,
+      "object": "橙色托盘",
+      "prompt": "orange tray",
+      "score": 0.9609375,
+      "maskPixels": 58202,
+      "holePixels": 9135,
+      "bbox_xyxy": [
+        826,
+        290,
+        1126,
+        530
+      ],
+      "prefix": "da3-only/03",
+      "holeMedianDa3M": 0.8573501706123352,
+      "holeMedianPlaneM": 0.8791380524635315,
+      "holePlaneDeltaMedianAbsM": 0.021030664443969727,
+      "unchangedOutsideHole": true,
+      "matchesPreviousRgbAndMaskPng": true
+    },
+    {
+      "round": 4,
+      "object": "红苹果",
+      "prompt": "red apple",
+      "score": 0.9609375,
+      "maskPixels": 9177,
+      "holePixels": 1972,
+      "bbox_xyxy": [
+        653,
+        300,
+        761,
+        408
+      ],
+      "prefix": "da3-only/04",
+      "holeMedianDa3M": 0.8930559158325195,
+      "holeMedianPlaneM": 0.9466031789779663,
+      "holePlaneDeltaMedianAbsM": 0.05357617139816284,
+      "unchangedOutsideHole": true,
+      "matchesPreviousRgbAndMaskPng": true
+    },
+    {
+      "round": 5,
+      "object": "青色托盘",
+      "prompt": "teal tray",
+      "score": 0.92578125,
+      "maskPixels": 33659,
+      "holePixels": 5755,
+      "bbox_xyxy": [
+        179,
+        193,
+        435,
+        374
+      ],
+      "prefix": "da3-only/05",
+      "holeMedianDa3M": 0.9702775478363037,
+      "holeMedianPlaneM": 1.059718132019043,
+      "holePlaneDeltaMedianAbsM": 0.08773517608642578,
+      "unchangedOutsideHole": true,
+      "matchesPreviousRgbAndMaskPng": true
+    },
+    {
+      "round": 6,
+      "object": "橙子",
+      "prompt": "orange fruit",
+      "score": 0.9609375,
+      "maskPixels": 7144,
+      "holePixels": 1634,
+      "bbox_xyxy": [
+        603,
+        173,
+        696,
+        269
+      ],
+      "prefix": "da3-only/06",
+      "holeMedianDa3M": 0.8929183483123779,
+      "holeMedianPlaneM": 1.0607616901397705,
+      "holePlaneDeltaMedianAbsM": 0.16790840029716492,
+      "unchangedOutsideHole": true,
+      "matchesPreviousRgbAndMaskPng": true
+    }
+  ]
+}

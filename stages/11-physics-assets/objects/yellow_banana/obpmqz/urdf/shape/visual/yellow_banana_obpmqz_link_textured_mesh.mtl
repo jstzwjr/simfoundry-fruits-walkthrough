@@ -1,0 +1,10 @@
+# https://github.com/mikedh/trimesh
+
+newmtl Material.002
+Ka 0.40000000 0.40000000 0.40000000
+Kd 0.40000000 0.40000000 0.40000000
+Ks 0.40000000 0.40000000 0.40000000
+Ns 1.00000000
+map_Kd ../../material/yellow_banana_obpmqz_link_textured_mesh_Kd.png
+map_Pm ../../material/yellow_banana_obpmqz_link_textured_mesh_Pm.png
+map_Pr ../../material/yellow_banana_obpmqz_link_textured_mesh_Pr.png

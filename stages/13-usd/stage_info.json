@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "backend": "Isaac Sim 6.1 native URDFImporter",
+  "dataset_name": "real2sim-assets",
+  "official_omnigibson_importer_used": false,
+  "output_validation": "USD default prim, rigid mass, collision count, texture files",
+  "omnigibson_scene_compatibility": "unverified; Stage 14 was not run",
+  "n_objects": 6,
+  "native_manifest": "native_import_manifest.json"
+}

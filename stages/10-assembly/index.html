@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fruits · 第 10 阶段组装场景</title>
+<style>
+:root{color-scheme:light;--paper:#f4f2e9;--card:#fffdf5;--ink:#252720;--muted:#5c6559;--line:#d6d3c8;--green:#255d48}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:1378px;margin:auto;padding:31px clamp(13px,4vw,48px) 48px}
+h1,h2,p,figure{margin:0}h1{font-size:clamp(28px,4.5vw,47px);line-height:1.2;letter-spacing:-.04em}h2{font-size:1.24rem}
+header p,.muted,figcaption{color:var(--muted)}header p{margin-top:6px}
+nav,.tools,#object-options,.links{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+nav{margin:16px 0 8px}
+button{cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:5px 11px;border-radius:5px;font:inherit}
+button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+#viewer{position:relative;width:100%;height:clamp(360px,63vh,650px);border:1px solid var(--line);border-radius:7px;overflow:hidden;background:#f0eee7}
+#canvas{display:block;width:100%;height:100%;touch-action:none}#message{position:absolute;inset:0;display:grid;place-content:center;color:var(--muted);pointer-events:none}
+#message[hidden],#object-options[hidden]{display:none}
+.tools{justify-content:space-between;margin:9px 0}.tools div{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#object-options{margin:7px 0 12px}#object-options label{display:flex;align-items:center;gap:4px;padding-right:6px}
+#detail{min-height:1.6em;color:var(--muted)}
+.reference{margin-top:25px;padding-top:14px;border-top:1px solid var(--line)}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:9px 0 8px}
+figure{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--card)}
+figure img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:contain;background:#e6e2d9}figcaption{padding:5px 9px}
+a{color:var(--green);text-underline-offset:3px}small{color:var(--muted)}
+.links{margin:10px 0}
+@media(max-width:600px){.photos{grid-template-columns:1fr}main{padding-top:20px}}
+</style>
+</head>
+<body><a href="../../index.html" style="display:inline-block;padding:.6rem 1rem;color:#157059">← 返回阶段目录</a>
+<main>
+<header>
+<h1>Fruits · 第 10 阶段组装场景</h1>
+<p>把六件模型按照第 8 阶段估计的位置、朝向和大小，放进第 4 阶段的桌面坐标系。</p>
+</header>
+<nav id="modes" aria-label="切换组装视图"></nav>
+<p id="detail"></p>
+<div class="tools">
+  <small>拖动旋转，滚轮缩放，右键拖动平移。</small>
+  <div><label><input id="grid" type="checkbox" checked> 桌面参考网格</label><button id="top" type="button">俯视</button><button id="reset" type="button">重置视角</button></div>
+</div>
+<div id="object-options" role="group" aria-label="显示或隐藏单个物体"></div>
+<div id="viewer"><canvas id="canvas" aria-label="可旋转的桌面三维场景"></canvas><p id="message">正在加载点云和带纹理模型</p></div>
+<section class="reference">
+<h2>同一帧的两种背景</h2>
+<div class="photos">
+  <figure><a href="preview/reference.png"><img src="preview/reference.png" alt="视频参考帧"></a><figcaption>参考帧，桌面仍有水果与托盘</figcaption></figure>
+  <figure><a href="preview/background.png"><img src="preview/background.png" alt="移除六个物体后的桌面"></a><figcaption>第 5 阶段移除物体并补洞后的桌面</figcaption></figure>
+</div>
+<div class="links"><a href="assembled_scene.glb">六件带纹理模型 GLB</a> · <a href="observed.ply">原始点云 PLY</a> · <a href="background.ply">补洞背景点云 PLY</a> · <a href="stage_info.json">阶段记录</a> · <a href="logs/stage10.log">运行日志</a></div>
+<small>原脚本在内存中组装场景，并保存阶段记录。GLB、PLY 和网页是本次另外导出的检查产物。两份 PLY 使用桌面 Z 轴朝上的坐标，GLB 按格式惯例转换为 Y 轴朝上。</small>
+</section>
+</main>
+<script>window.stage10Clouds={};</script>
+<script src="preview/stats.js"></script>
+<script src="preview/observed.js"></script>
+<script src="preview/background.js"></script>
+<script src="preview/scene.js"></script>
+<script src="viewer.js"></script>
+</body>
+</html>
+

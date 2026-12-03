@@ -1,0 +1,61 @@
+FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+加载本地 FLUX 权重 <模型目录>/black-forest-labs/FLUX.1-Kontext-dev
+
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]`torch_dtype` is deprecated! Use `dtype` instead!
+
+
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s][A
+Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 75.55it/s]
+
+Loading pipeline components...:  43%|████▎     | 3/7 [00:00<00:00, 12.78it/s]You set `add_prefix_space`. The tokenizer needs to be converted from the slow tokenizers
+
+Loading pipeline components...:  71%|███████▏  | 5/7 [00:00<00:00, 10.89it/s]
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s][A
+Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 148.75it/s]
+
+Loading pipeline components...: 100%|██████████| 7/7 [00:00<00:00, 13.49it/s]
+开始 FLUX 01 梨 洋红色轮廓（复用相同输入的推理） 1024
+完成 FLUX 01 梨 1.38 s
+开始 FLUX 02 香蕉 洋红色轮廓（复用相同输入的推理） 1024
+拒绝并重试 FLUX 02 香蕉 目标遮罩重叠 0.998 灰色残留 0.0
+开始 FLUX 02 香蕉 灰色遮盖 640
+完成 FLUX 02 香蕉 111.8 s
+开始 FLUX 03 橙色托盘 灰色遮盖 640
+完成 FLUX 03 橙色托盘 111.07 s
+开始 FLUX 04 红苹果 灰色遮盖 640
+完成 FLUX 04 红苹果 111.76 s
+开始 FLUX 05 青色托盘 灰色遮盖 640
+完成 FLUX 05 青色托盘 112.54 s
+开始 FLUX 06 橙子 灰色遮盖 640
+完成 FLUX 06 橙子 112.28 s
+[93m[WARN ] Dependency `gsplat` is required for rendering 3DGS. Install via: pip install git+https://github.com/nerfstudio-project/gsplat.git@0b4dddf04cb687367602c01196913cde6a743d70[0m
+[DA3] 加载模型：<模型目录>/depth-anything/DA3NESTED-GIANT-LARGE-1.1
+[97m[INFO ] using SwiGLU layer as FFN[0m
+[97m[INFO ] using MLP layer as FFN[0m
+Loading weights from local directory
+[97m[INFO ] Processed Images Done taking 0.019899606704711914 seconds. Shape:  torch.Size([1, 3, 280, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.22089362144470215 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0003437995910644531 seconds[0m
+完成 DA3 01 梨 2578 pixels
+[97m[INFO ] Processed Images Done taking 0.005534172058105469 seconds. Shape:  torch.Size([1, 3, 280, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.5776925086975098 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00034546852111816406 seconds[0m
+完成 DA3 02 香蕉 2918 pixels
+[97m[INFO ] Processed Images Done taking 0.005474567413330078 seconds. Shape:  torch.Size([1, 3, 280, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.13407015800476074 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00031685829162597656 seconds[0m
+完成 DA3 03 橙色托盘 9135 pixels
+[97m[INFO ] Processed Images Done taking 0.004784584045410156 seconds. Shape:  torch.Size([1, 3, 280, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.13418173789978027 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0003287792205810547 seconds[0m
+完成 DA3 04 红苹果 1975 pixels
+[97m[INFO ] Processed Images Done taking 0.005689382553100586 seconds. Shape:  torch.Size([1, 3, 280, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.1340630054473877 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00033211708068847656 seconds[0m
+完成 DA3 05 青色托盘 5764 pixels
+[97m[INFO ] Processed Images Done taking 0.005749702453613281 seconds. Shape:  torch.Size([1, 3, 280, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.13404512405395508 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00032711029052734375 seconds[0m
+完成 DA3 06 橙子 1639 pixels
+验证通过：6 轮，PDA 关闭，洞外逐像素保持

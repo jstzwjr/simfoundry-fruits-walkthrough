@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fruits · 第 12 阶段物理落稳</title>
+<style>
+:root{color-scheme:light;--paper:#f4f2e9;--card:#fffdf5;--ink:#252720;--muted:#5c6559;--line:#d6d3c8;--green:#255d48}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:1340px;margin:auto;padding:29px clamp(13px,4vw,45px) 48px}h1,h2,p{margin:0}
+h1{font-size:clamp(27px,4.5vw,46px);line-height:1.2;letter-spacing:-.04em}h2{font-size:1.25rem}
+header p,.muted,small{color:var(--muted)}header p{margin-top:6px}
+.row,.tools,.links{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row{margin:16px 0 9px;justify-content:space-between}
+button{cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:5px 11px;border-radius:5px;font:inherit}
+#play{background:var(--green);border-color:var(--green);color:#fff}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+#viewer{position:relative;width:100%;height:clamp(320px,58vh,630px);border:1px solid var(--line);border-radius:7px;overflow:hidden;background:#f0eee7}
+#canvas{display:block;width:100%;height:100%;touch-action:none}#message{position:absolute;inset:0;display:grid;place-content:center;color:var(--muted);pointer-events:none}#message[hidden]{display:none}
+.timeline{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;margin:9px 0 7px}
+input[type=range]{width:100%;accent-color:var(--green)}
+#time-label{font-variant-numeric:tabular-nums}
+.notes{margin-top:20px;padding-top:12px;border-top:1px solid var(--line)}
+.notes p{margin-top:6px}
+table{border-collapse:collapse;width:100%;max-width:760px;margin:10px 0 6px;background:var(--card)}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:right;font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}
+a{color:var(--green);text-underline-offset:3px}
+.links{margin-top:14px}
+@media(max-width:620px){main{padding-top:20px}th,td{padding:4px;font-size:.85rem}.timeline{grid-template-columns:1fr}}
+</style>
+</head>
+<body><a href="../../index.html" style="display:inline-block;padding:.6rem 1rem;color:#157059">← 返回阶段目录</a>
+<main>
+<header><h1>Fruits · 第 12 阶段物理落稳</h1>
+<p>用第 11 阶段的碰撞壳，在 PyBullet 里把六件物体抬高 5 厘米，再一起放下。</p></header>
+<div class="row">
+<div class="tools"><button id="play">播放模拟</button><button id="original">重建位姿</button><button id="raised">抬高后</button><button id="final">落稳结果</button></div>
+<div class="tools"><label><input id="tabletop" type="checkbox"> 桌面点云</label><label><input id="grid" type="checkbox" checked> 参考网格</label><button id="top">俯视</button><button id="reset">重置视角</button></div>
+</div>
+<div id="viewer"><canvas id="canvas" aria-label="可旋转的物理落稳过程"></canvas><p id="message">正在加载三维模型和模拟记录</p></div>
+<div class="timeline"><input id="timeline" type="range" min="-1" value="-1" aria-label="模拟进度"><span id="time-label" aria-live="off"></span></div>
+<small>拖动三维视图旋转，滚轮缩放。播放使用这次运行记录下来的位姿。默认显示模拟平面。勾选「桌面点云」可以对照重建背景，背景点可能挡住橙色托盘的一部分。</small>
+<section class="notes">
+<h2>落稳后，物体移动了多少</h2>
+<p id="steps"></p>
+<table aria-label="相比第 8 阶段重建位姿的变化"><thead><tr><th>物体</th><th>水平移动（mm）</th><th>高度变化（mm）</th><th>旋转（°）</th><th>平面接触点</th></tr></thead><tbody id="stats"></tbody></table>
+<p><small>变化量以抬高前的重建位姿为参照。高度为负代表下降。接触点是物理引擎报告的碰撞壳接触点。</small></p>
+<div class="links"><a href="stabilized_objects.glb">落稳后的六件模型 GLB</a> · <a href="pb_scene_poses.json">最终位姿 JSON</a> · <a href="simulation_trace.json">过程记录 JSON</a> · <a href="stage_info.json">阶段记录</a></div>
+</section>
+</main>
+<script>window.stage10Clouds={};</script>
+<script src="preview/simulation.js"></script>
+<script src="preview/background.js"></script>
+<script src="preview/scene.js"></script>
+<script src="viewer.js"></script>
+</body>
+</html>

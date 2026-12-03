@@ -1,0 +1,40 @@
+[93m[WARN ] Dependency `gsplat` is required for rendering 3DGS. Install via: pip install git+https://github.com/nerfstudio-project/gsplat.git@0b4dddf04cb687367602c01196913cde6a743d70[0m
+[DA3] 加载模型：<模型目录>/depth-anything/DA3NESTED-GIANT-LARGE-1.1
+[97m[INFO ] using SwiGLU layer as FFN[0m
+[97m[INFO ] using MLP layer as FFN[0m
+Loading weights from local directory
+[97m[INFO ] Processed Images Done taking 0.00623631477355957 seconds. Shape:  torch.Size([1, 3, 280, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.5710375308990479 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0006420612335205078 seconds[0m
+DA3 01 梨 0.581 s
+[97m[INFO ] Processed Images Done taking 0.00516963005065918 seconds. Shape:  torch.Size([1, 3, 280, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.13911652565002441 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00029468536376953125 seconds[0m
+DA3 02 香蕉 0.147 s
+[97m[INFO ] Processed Images Done taking 0.004981517791748047 seconds. Shape:  torch.Size([1, 3, 280, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.1339588165283203 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002772808074951172 seconds[0m
+DA3 03 橙色托盘 0.141 s
+[97m[INFO ] Processed Images Done taking 0.004247903823852539 seconds. Shape:  torch.Size([1, 3, 280, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.13373351097106934 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00030422210693359375 seconds[0m
+DA3 04 红苹果 0.141 s
+[97m[INFO ] Processed Images Done taking 0.00472569465637207 seconds. Shape:  torch.Size([1, 3, 280, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.13379907608032227 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002884864807128906 seconds[0m
+DA3 05 青色托盘 0.141 s
+[97m[INFO ] Processed Images Done taking 0.005769252777099609 seconds. Shape:  torch.Size([1, 3, 280, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.13375544548034668 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0002918243408203125 seconds[0m
+DA3 06 橙子 0.142 s
+Loading pretrained fmde from <模型目录>/Rain729/Prior-Depth-Anything/depth_anything_v2_vitl.pth...
+Freezing the decoder now.
+Freezing the encoder now.
+Loading checkpoint from <模型目录>/Rain729/Prior-Depth-Anything/prior_depth_anything_vitb.pth...
+PDA 01 梨 2578 pixels 0.7946089506149292 m 0.575 s
+PDA 02 香蕉 2915 pixels 0.8927649855613708 m 0.177 s
+PDA 03 橙色托盘 9135 pixels 0.8785092830657959 m 0.17 s
+PDA 04 红苹果 1972 pixels 0.9463226795196533 m 0.174 s
+PDA 05 青色托盘 5755 pixels 1.0585956573486328 m 0.172 s
+PDA 06 橙子 1634 pixels 1.0575199127197266 m 0.174 s
+VALIDATED 6 rounds; model use and merge invariants verified

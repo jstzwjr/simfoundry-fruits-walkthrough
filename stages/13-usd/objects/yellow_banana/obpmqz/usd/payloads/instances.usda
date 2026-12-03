@@ -1,0 +1,90 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    upAxis = "Z"
+)
+
+def Scope "Instances"
+{
+    def Xform "yellow_banana_obpmqz_link_textured_mesh" (
+        prepend references = @./geometries.usd@</Geometries/yellow_banana_obpmqz_link_textured_mesh>
+    )
+    {
+        over "yellow_banana_obpmqz_link_textured_mesh" (
+            apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            custom rel material:binding
+            prepend rel material:binding = </Instances/yellow_banana_obpmqz_link_textured_mesh/VisualMaterials/tn__Material002_XH>
+        }
+
+        def Scope "VisualMaterials"
+        {
+            def Material "tn__Material002_XH" (
+                instanceable = true
+                prepend references = @./materials.usda@</Materials/tn__Material002_XH>
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "link_textured_mesh_collision_0" (
+        prepend references = @./geometries.usd@</Geometries/link_textured_mesh_collision_0>
+    )
+    {
+        over "link_textured_mesh_collision_0" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+        )
+        {
+            token physics:approximation = "convexHull"
+            token purpose = "guide"
+        }
+    }
+
+    def Xform "link_textured_mesh_collision_1" (
+        prepend references = @./geometries.usd@</Geometries/link_textured_mesh_collision_1>
+    )
+    {
+        over "link_textured_mesh_collision_1" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+        )
+        {
+            token physics:approximation = "convexHull"
+            token purpose = "guide"
+        }
+    }
+
+    def Xform "link_textured_mesh_collision_2" (
+        prepend references = @./geometries.usd@</Geometries/link_textured_mesh_collision_2>
+    )
+    {
+        over "link_textured_mesh_collision_2" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+        )
+        {
+            token physics:approximation = "convexHull"
+            token purpose = "guide"
+        }
+    }
+
+    def Xform "link_textured_mesh_collision_3" (
+        prepend references = @./geometries.usd@</Geometries/link_textured_mesh_collision_3>
+    )
+    {
+        over "link_textured_mesh_collision_3" (
+            apiSchemas = ["PhysicsCollisionAPI", "NewtonCollisionAPI", "PhysicsMeshCollisionAPI", "NewtonMeshCollisionAPI"]
+        )
+        {
+            token physics:approximation = "convexHull"
+            token purpose = "guide"
+        }
+    }
+}
+

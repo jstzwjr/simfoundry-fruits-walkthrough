@@ -1,0 +1,111 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "tfwqyz"
+    doc = """Generated from Composed Stage of root layer /tmp/fruits_native_usd_f_co6cd9/tfwqyz/payloads/base.usd
+"""
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @./robot.usda@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "tfwqyz" (
+    prepend apiSchemas = ["GeomModelAPI", "PhysicsArticulationRootAPI", "NewtonArticulationRootAPI"]
+    assetInfo = {
+        string name = "tfwqyz"
+    }
+    kind = "component"
+)
+{
+    float3[] extentsHint = [(-0.03085287, -0.02966752, -0.04485679), (0.03009116, 0.03087677, 0.04365135), (3.4028235e38, 3.4028235e38, 3.4028235e38), (-3.4028235e38, -3.4028235e38, -3.4028235e38), (3.4028235e38, 3.4028235e38, 3.4028235e38), (-3.4028235e38, -3.4028235e38, -3.4028235e38), (-0.029416522, -0.028340748, -0.04515635), (0.029962866, 0.030425683, 0.044041175)]
+    bool newton:selfCollisionEnabled = 0
+
+    def Scope "Materials"
+    {
+    }
+
+    def Scope "Geometry"
+    {
+        def Xform "link_textured_mesh" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+        )
+        {
+            double[] newton:inertia = [0.00007383219905136778, 0.0000596461253820262, 0.00007049233307599517, -0.000004383531324586034, 0.000002432251646369622, 0.000006550032687778882]
+            point3f physics:centerOfMass = (-0.0010707965, 0.0009670685, -0.013077444)
+            float3 physics:diagonalInertia = (0.00005522081, 0.0000735104, 0.000075239455)
+            float physics:mass = 0.17
+            quatf physics:principalAxes = (0.37231266, -0.48122042, 0.3578377, -0.70835185)
+
+            def Xform "yellow_pear_tfwqyz_link_textured_mesh" (
+                instanceable = true
+                prepend references = @./instances.usda@</Instances/yellow_pear_tfwqyz_link_textured_mesh>
+            )
+            {
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Xform "link_textured_mesh_collision_0" (
+                instanceable = true
+                prepend references = @./instances.usda@</Instances/link_textured_mesh_collision_0>
+            )
+            {
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (0.009333670139, 0.007171879988, 0.009617630392)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Xform "link_textured_mesh_collision_1" (
+                instanceable = true
+                prepend references = @./instances.usda@</Instances/link_textured_mesh_collision_1>
+            )
+            {
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (0.05937939137, 0.05876642838, 0.05951678008)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Xform "link_textured_mesh_collision_2" (
+                instanceable = true
+                prepend references = @./instances.usda@</Instances/link_textured_mesh_collision_2>
+            )
+            {
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (0.03407675028, 0.0342185311, 0.01717122085)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Xform "link_textured_mesh_collision_3" (
+                instanceable = true
+                prepend references = @./instances.usda@</Instances/link_textured_mesh_collision_3>
+            )
+            {
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (0.006471769884, 0.005478770006, 0.00288176001)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Scope "Physics"
+    {
+    }
+
+    def Scope "VisualMaterials"
+    {
+    }
+}
+

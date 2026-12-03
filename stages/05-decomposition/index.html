@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fruits · 第 5 阶段 FLUX 补画</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f5f2ea;
+    --paper: #fffdf7;
+    --ink: #28291e;
+    --subtle: #5d5d4e;
+    --line: #dad4c5;
+    --accent: #266a54;
+    --accent-ink: #fff;
+    --badge: #dfebe2;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #21221f;
+      --paper: #292b26;
+      --ink: #f0ece0;
+      --subtle: #c2bfb2;
+      --line: #494b41;
+      --accent: #a1dfc0;
+      --accent-ink: #163324;
+      --badge: #354a3d;
+    }
+  }
+  * {box-sizing:border-box}
+  body {margin:0;color:var(--ink);background:var(--bg);font:16px/1.6 system-ui,sans-serif}
+  main {max-width:1180px;margin:auto;padding:36px 24px 60px}
+  h1,h2,h3,p,figure {margin:0}
+  h1 {font-size:clamp(30px,5vw,52px);line-height:1.14;letter-spacing:-.03em}
+  h2 {font-size:1.55rem;line-height:1.28}
+  h3 {font-size:1.13rem}
+  a {color:var(--accent);text-underline-offset:.18em}
+  .lead {max-width:770px;color:var(--subtle);margin:12px 0 16px}
+  .jump {display:flex;flex-wrap:wrap;gap:12px 22px}
+  section {margin-top:34px;border-top:1px solid var(--line);padding-top:22px}
+  .media-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:13px}
+  .media-grid.three {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .media-grid.five {grid-template-columns:repeat(5,minmax(0,1fr))}
+  figure {min-width:0}
+  figure a {display:block;background:var(--paper);overflow:hidden;border-radius:5px}
+  img {display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+  .square img {aspect-ratio:1}
+  .alpha img {background:repeating-conic-gradient(#777 0% 25%,#bbb 0% 50%) 0 0/16px 16px}
+  figcaption {font-size:.87rem;color:var(--subtle);margin-top:5px;overflow-wrap:anywhere}
+  figcaption b {color:var(--ink)}
+  .small {font-size:.9rem;color:var(--subtle);margin-top:8px}
+  .rounds {display:flex;flex-wrap:wrap;gap:8px;margin:13px 0 18px}
+  button {font:inherit;cursor:pointer;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:6px 13px}
+  button[aria-pressed="true"] {background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:650}
+  button:focus-visible,a:focus-visible {outline:2px solid var(--accent);outline-offset:3px}
+  .section-head {display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;justify-content:space-between}
+  .stat {color:var(--subtle);font-size:.88rem;font-variant-numeric:tabular-nums}
+  .stage {margin-top:18px}
+  .legend {display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px;font-size:.87rem;color:var(--subtle)}
+  .ramp {width:100px;height:9px;border-radius:3px;background:linear-gradient(90deg,#30123b,#466cf0,#29eea1,#e6db37,#bd260d)}
+  .hole {display:inline-block;width:.7em;height:.7em;background:#000;vertical-align:baseline;outline:1px solid var(--line)}
+  .note {border-left:3px solid var(--accent);padding:8px 12px;background:var(--badge);margin-top:13px;font-size:.9rem}
+  @media (max-width:850px) {.media-grid.three,.media-grid.five {grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:520px) {main{padding:24px 14px 40px}.media-grid,.media-grid.three,.media-grid.five{grid-template-columns:1fr}}
+</style>
+</head>
+<body><a href="../../index.html" style="display:inline-block;padding:.6rem 1rem;color:#157059">← 返回阶段目录</a>
+<main>
+  <h1>Fruits · 第 5 阶段 FLUX 补画</h1>
+  <p class="lead">参考帧 11。本地 FLUX.1-Kontext-dev 依次移走六件物体。深度默认使用 Prior Depth Anything 补洞，可以对照使用相同输入的 DA3 直填与桌面平面补洞。</p>
+  <nav class="jump" aria-label="页面章节">
+    <a href="#input">准备参考图</a><a href="#rounds">逐轮查看</a><a href="#result">最终结果</a>
+  </nav>
+
+  <section id="input">
+    <h2>准备参考图</h2>
+    <div class="media-grid">
+      <figure><a href="01-reference.png"><img src="01-reference.png" alt="Fruits 原始参考图，桌上有六件物体"></a><figcaption><b>原始参考图</b> · 1280 × 720，后续轮次以此对齐旧深度</figcaption></figure>
+      <figure><a href="02-gpt-enhanced.png"><img src="02-gpt-enhanced.png" alt="GPT 增强后的参考图"></a><figcaption><b>GPT 增强对比</b> · 1672 × 941，供观察纹理变化</figcaption></figure>
+      <figure><a href="03-objects-annotated.png"><img loading="lazy" src="03-objects-annotated.png" alt="六件物体的初始识别框"></a><figcaption><b>识别名单</b> · ChatGPT 给名称，SAM3 遮罩生成边界框</figcaption></figure>
+      <figure><a href="08-gpt-background.png"><img loading="lazy" src="08-gpt-background.png" alt="GPT 补画的无水果桌面与黑色标记"></a><figcaption><b>上一版 GPT 背景素材</b> · 用于对照此前的整图生成、局部贴回方法</figcaption></figure>
+    </div>
+    <p class="small"><a href="detections.json">物体名单和二维框</a> · <a href="flux-stage5/summary.json">FLUX 运行记录</a> · <a href="flux-stage5/run.log">FLUX 日志</a> · <a href="flux-pda/summary.json">补洞对比数据</a> · <a href="flux-pda/run.log">Prior Depth Anything 日志</a> · <a href="da3-only/summary.json">上一版 GPT Image 运行记录</a></p>
+  </section>
+
+  <section id="rounds">
+    <h2>逐轮查看</h2>
+    <div id="round-controls" class="rounds" role="group" aria-label="选择移除轮次"></div>
+    <div class="section-head">
+      <h3 id="round-title" aria-live="polite"></h3>
+      <p id="round-stats" class="stat"></p>
+    </div>
+    <h3 class="stage">彩色图与物体遮罩</h3>
+    <div id="rgb-steps" class="media-grid five"></div>
+    <h3 class="stage">FLUX 输入与原始输出</h3>
+    <div id="flux-steps" class="media-grid square"></div>
+    <details class="stage"><summary>查看本轮提示词</summary><p class="small" id="flux-prompt"></p></details>
+    <h3 class="stage">两版擦除后的彩色图</h3>
+    <div id="rgb-comparison" class="media-grid"></div>
+    <h3 class="stage">FLUX 擦除后的深度 · 默认 Prior Depth Anything</h3>
+    <div class="legend"><span class="ramp" aria-hidden="true"></span><span id="depth-range"></span><span><span class="hole" aria-hidden="true"></span> 黑色为未知深度</span></div>
+    <div id="depth-steps" class="media-grid three"></div>
+    <h3 class="stage">相同 FLUX 输入的三种补洞结果</h3>
+    <p class="small">用洞内和紧邻的洞外像素比较深度跳变。六轮合计，中位数从 DA3 直填的 33.1 毫米降到 Prior Depth Anything 的 2.4 毫米。这个数反映边缘衔接的平顺程度。</p>
+    <div id="depth-comparison" class="media-grid three"></div>
+    <p id="depth-stats" class="small"></p>
+    <p class="small"><a id="round-arrays">下载本轮 Prior Depth Anything 数组（NPZ）</a> · <a id="round-direct-arrays">下载本轮 DA3 直填数组（NPZ）</a></p>
+    <p class="small">GPT Image 深度对照 · <a id="gpt-direct-depth">DA3 直填</a> · <a id="prior-comparison">Prior Depth Anything</a></p>
+    <p class="note">物体名单沿用前一版。每轮用 SAM3 在当前图上找出物体，FLUX 处理带轮廓或先遮住物体的局部裁图。合成时给遮罩扩边、做平滑过渡，再用 SAM3 检查物体是否残留。深度先用本地 DA3 重估，再默认由 Prior Depth Anything 用洞外的旧深度对齐并细化。开启版和直填版使用同一批彩色图、遮罩和 DA3 预测。</p>
+  </section>
+
+  <section id="result">
+    <h2>六轮结束后的桌面</h2>
+    <div class="media-grid">
+      <figure><a href="flux-stage5/06-after.png"><img loading="lazy" src="flux-stage5/06-after.png" alt="FLUX 逐轮擦除后的桌面"></a><figcaption><b>本次 FLUX 局部补画</b></figcaption></figure>
+      <figure><a href="da3-only/06-after.png"><img loading="lazy" src="da3-only/06-after.png" alt="此前 GPT Image 补画后的桌面"></a><figcaption><b>上一版 GPT Image 背景贴回</b></figcaption></figure>
+    </div>
+    <h3 class="stage">六轮后的深度对比</h3>
+    <div class="media-grid three">
+      <figure><a href="flux-pda/06-depth-merged.png"><img loading="lazy" src="flux-pda/06-depth-merged.png" alt="FLUX 彩色图对应的 Prior Depth Anything 最终深度"></a><figcaption><b>默认 · Prior Depth Anything</b> · <a href="flux-pda/06-depth-final.npy">下载深度数组</a></figcaption></figure>
+      <figure><a href="flux-stage5/06-depth-merged.png"><img loading="lazy" src="flux-stage5/06-depth-merged.png" alt="FLUX 彩色图对应的 DA3 直填深度"></a><figcaption><b>本次 DA3 直填</b> · <a href="flux-stage5/06-depth-final.npy">下载深度数组</a></figcaption></figure>
+      <figure><a href="flux-stage5/06-depth-plane.png"><img loading="lazy" src="flux-stage5/06-depth-plane.png" alt="本次用桌面平面补洞的深度图"></a><figcaption><b>本次桌面平面填洞</b> · <a href="flux-stage5/06-depth-plane-final.npy">下载深度数组</a></figcaption></figure>
+    </div>
+    <p class="small">FLUX 版的梨形接缝较淡。香蕉位置仍有暗影，青色托盘原来遮住的黑色标记没有完全接上。Prior Depth Anything 大幅减弱了直填的深度断层，青色托盘位置还能看出较淡的轮廓。</p>
+  </section>
+</main>
+<script type="application/json" id="run-data">{"referenceFrame":11,"depthShape":[252,448],"colorRangeM":[0.7302879989147186,1.435410392284393],"imageModel":"FLUX.1-Kontext-dev","rgbStrategy":"sequential local edits of outlined or painted-over crops with feathered merge and SAM3 removal validation","fluxInputSize":[640,640],"fluxSteps":28,"fluxDiffusersVersion":"0.36.0","fluxPeakAllocatedGiBIncludingSAM3":4.97,"priorDepthAnythingEnabled":true,"depthFill":"Prior Depth Anything v1.0 using saved DA3 outputs from the FLUX run","rounds":[{"round":1,"object":"梨","prompt":"yellow pear","fluxPrompt":"Remove the yellow pear marked by the magenta outline, including its cast shadow, and erase the magenta outline. Fill the cleared area with the same wooden tabletop, matching nearby wood grain, perspective, lighting, and color. Preserve other objects, existing tape markings, camera viewpoint, and the rest of the image. Add no objects.","seed":81,"editGuide":"洋红色轮廓（复用相同输入的推理）","fluxOutputSize":[1024,1024],"remainingMaskOverlap":0,"score":0.953125,"maskPixels":12297,"holePixels":2578,"bbox_xyxy":[664,494,783,647],"cropBox":[531,336,915,720],"prefix":"flux-stage5/01","rgbSeconds":1.38,"holeMedianDa3M":0.7648162841796875,"holeMedianPlaneM":0.8075401186943054,"unchangedOutsideHole":true,"holeDa3VsPlaneMedianAbsM":0.04276522994041443,"holePdaVsPlaneMedianAbsM":0.00325050950050354,"holeMedianAlignedM":0.808660626411438,"holeMedianPdaM":0.8111261129379272,"pdaSeconds":0.826,"boundaryPairs":232,"directBoundaryMedianMm":44.28550601005554,"pdaBoundaryMedianMm":2.4312734603881836,"planeBoundaryMedianMm":2.2050440311431885},{"round":2,"object":"香蕉","prompt":"yellow banana","fluxPrompt":"Restore the tabletop in the solid gray missing area. Replace the entire gray area with natural wood grain that continues the surrounding table, matching the perspective, wood color and illumination. Remove the gray patch and any remaining shadow. Keep surrounding objects, black tape markings and framing fixed.","seed":182,"editGuide":"灰色遮盖","fluxOutputSize":[640,640],"remainingMaskOverlap":0,"score":0.9609375,"maskPixels":11590,"holePixels":2918,"bbox_xyxy":[428,357,548,576],"cropBox":[264,242,712,690],"prefix":"flux-stage5/02","rgbSeconds":111.8,"holeMedianDa3M":0.907483696937561,"holeMedianPlaneM":0.8977184295654297,"unchangedOutsideHole":true,"holeDa3VsPlaneMedianAbsM":0.009870082139968872,"holePdaVsPlaneMedianAbsM":0.003354668617248535,"holeMedianAlignedM":0.9000591039657593,"holeMedianPdaM":0.9014672040939331,"pdaSeconds":0.206,"boundaryPairs":318,"directBoundaryMedianMm":8.463352918624878,"pdaBoundaryMedianMm":2.3016631603240967,"planeBoundaryMedianMm":1.802891492843628},{"round":3,"object":"橙色托盘","prompt":"orange tray","fluxPrompt":"Restore the tabletop in the solid gray missing area. Replace the entire gray area with natural wood grain that continues the surrounding table, matching the perspective, wood color and illumination. Remove the gray patch and any remaining shadow. Keep surrounding objects, black tape markings and framing fixed.","seed":183,"editGuide":"灰色遮盖","fluxOutputSize":[640,640],"remainingMaskOverlap":0,"score":0.9609375,"maskPixels":58217,"holePixels":9135,"bbox_xyxy":[826,290,1127,530],"cropBox":[663,101,1280,718],"prefix":"flux-stage5/03","rgbSeconds":111.07,"holeMedianDa3M":0.8740146160125732,"holeMedianPlaneM":0.8790906667709351,"unchangedOutsideHole":true,"holeDa3VsPlaneMedianAbsM":0.004534900188446045,"holePdaVsPlaneMedianAbsM":0.001790463924407959,"holeMedianAlignedM":0.8803011775016785,"holeMedianPdaM":0.880246102809906,"pdaSeconds":0.201,"boundaryPairs":418,"directBoundaryMedianMm":5.742698907852173,"pdaBoundaryMedianMm":2.246171236038208,"planeBoundaryMedianMm":2.0702779293060303},{"round":4,"object":"红苹果","prompt":"red apple","fluxPrompt":"Restore the tabletop in the solid gray missing area. Replace the entire gray area with natural wood grain that continues the surrounding table, matching the perspective, wood color and illumination. Remove the gray patch and any remaining shadow. Keep surrounding objects, black tape markings and framing fixed.","seed":184,"editGuide":"灰色遮盖","fluxOutputSize":[640,640],"remainingMaskOverlap":0,"score":0.95703125,"maskPixels":9186,"holePixels":1975,"bbox_xyxy":[653,301,761,408],"cropBox":[515,162,899,546],"prefix":"flux-stage5/04","rgbSeconds":111.76,"holeMedianDa3M":0.9159449338912964,"holeMedianPlaneM":0.9464937448501587,"unchangedOutsideHole":true,"holeDa3VsPlaneMedianAbsM":0.03057873249053955,"holePdaVsPlaneMedianAbsM":0.002252519130706787,"holeMedianAlignedM":0.9465136528015137,"holeMedianPdaM":0.9479721188545227,"pdaSeconds":0.202,"boundaryPairs":190,"directBoundaryMedianMm":32.54956007003784,"pdaBoundaryMedianMm":2.474665641784668,"planeBoundaryMedianMm":2.053976058959961},{"round":5,"object":"青色托盘","prompt":"teal tray","fluxPrompt":"Restore the tabletop in the solid gray missing area. Replace the entire gray area with natural wood grain that continues the surrounding table, matching the perspective, wood color and illumination. Remove the gray patch and any remaining shadow. Keep surrounding objects, black tape markings and framing fixed.","seed":185,"editGuide":"灰色遮盖","fluxOutputSize":[640,640],"remainingMaskOverlap":0,"score":0.921875,"maskPixels":33708,"holePixels":5764,"bbox_xyxy":[179,193,435,374],"cropBox":[45,21,569,545],"prefix":"flux-stage5/05","rgbSeconds":112.54,"holeMedianDa3M":0.9467333555221558,"holeMedianPlaneM":1.059596300125122,"unchangedOutsideHole":true,"holeDa3VsPlaneMedianAbsM":0.1118757426738739,"holePdaVsPlaneMedianAbsM":0.009174942970275879,"holeMedianAlignedM":1.0448083877563477,"holeMedianPdaM":1.0471463203430176,"pdaSeconds":0.199,"boundaryPairs":346,"directBoundaryMedianMm":100.41505098342896,"pdaBoundaryMedianMm":2.567470073699951,"planeBoundaryMedianMm":4.103034734725952},{"round":6,"object":"橙子","prompt":"orange fruit","fluxPrompt":"Restore the tabletop in the solid gray missing area. Replace the entire gray area with natural wood grain that continues the surrounding table, matching the perspective, wood color and illumination. Remove the gray patch and any remaining shadow. Keep surrounding objects, black tape markings and framing fixed.","seed":186,"editGuide":"灰色遮盖","fluxOutputSize":[640,640],"remainingMaskOverlap":0,"score":0.94921875,"maskPixels":7199,"holePixels":1639,"bbox_xyxy":[603,173,697,269],"cropBox":[458,29,842,413],"prefix":"flux-stage5/06","rgbSeconds":112.28,"holeMedianDa3M":0.9075352549552917,"holeMedianPlaneM":1.0608991384506226,"unchangedOutsideHole":true,"holeDa3VsPlaneMedianAbsM":0.15326237678527832,"holePdaVsPlaneMedianAbsM":0.0026755332946777344,"holeMedianAlignedM":1.0634647607803345,"holeMedianPdaM":1.06447434425354,"pdaSeconds":0.203,"boundaryPairs":172,"directBoundaryMedianMm":156.51366114616394,"pdaBoundaryMedianMm":2.457916736602783,"planeBoundaryMedianMm":2.8738975524902344}],"depthPrefix":"flux-pda","pdaAlignmentK":5,"da3InferenceResolution":504,"pdaWeightFiles":["depth_anything_v2_vitl.pth","prior_depth_anything_vitb.pth"],"pdaFrozenForwardCalls":0,"pdaPeakTorchGiB":1.733,"sameFluxFramesMasksAndDa3":true,"boundaryComparison":{"directBoundaryMedianMm":33.1273078918457,"pdaBoundaryMedianMm":2.3894906044006348,"planeBoundaryMedianMm":2.324312925338745,"directBoundaryP90Mm":150.1966118812561,"pdaBoundaryP90Mm":4.478752613067627,"planeBoundaryP90Mm":5.958855152130127,"boundaryPairs":1676,"roundsWithLowerPdaMedian":6},"defaultDepthFill":"prior_depth_anything"}</script>
+<script>
+  const data = JSON.parse(document.getElementById("run-data").textContent);
+  const controls = document.getElementById("round-controls");
+  const rgb = document.getElementById("rgb-steps");
+  const depth = document.getElementById("depth-steps");
+  const comparison = document.getElementById("depth-comparison");
+  const fluxSteps = document.getElementById("flux-steps");
+  const rgbComparison = document.getElementById("rgb-comparison");
+  const [near, far] = data.colorRangeM;
+  document.getElementById("depth-range").textContent = near.toFixed(2) + " 米（近） → " + far.toFixed(2) + " 米（远）";
+
+  function renderFigures(container, steps) {
+    container.replaceChildren(...steps.map(([label, path, note, alpha]) => {
+      const figure = document.createElement("figure");
+      if (alpha) figure.className = "alpha";
+      const link = document.createElement("a");
+      link.href = path;
+      const image = document.createElement("img");
+      image.src = path;
+      image.alt = label + "，" + note;
+      link.append(image);
+      const caption = document.createElement("figcaption");
+      const title = document.createElement("b");
+      title.textContent = label;
+      caption.append(title, document.createElement("br"), note);
+      figure.append(link, caption);
+      return figure;
+    }));
+  }
+
+  function focusRound(index) {
+    const round = data.rounds[index];
+    const previous = index > 0 ? data.rounds[index - 1].prefix : null;
+    const p = round.prefix;
+    const number = p.split("/").at(-1);
+    const pd = data.depthPrefix + "/" + number;
+    const previousDepth = previous
+      ? data.depthPrefix + "/" + previous.split("/").at(-1) + "-depth-merged.png"
+      : "flux-stage5/00-depth-initial.png";
+    const gptPath = "da3-only/" + number;
+    controls.querySelectorAll("button").forEach((button, i) => button.setAttribute("aria-pressed", String(i === index)));
+    document.getElementById("round-title").textContent = "第 " + round.round + " 轮 · " + round.object;
+    document.getElementById("round-stats").textContent =
+      "SAM3 " + round.score.toFixed(3) + " · 遮罩 " + round.maskPixels.toLocaleString() + " 像素";
+    renderFigures(rgb, [
+      ["1. 擦除前", previous ? previous + "-after.png" : "01-reference.png", "这一轮收到的工作图"],
+      ["2. 定位物体", p + "-detect.png", "当前工作图上的物体框"],
+      ["3. 生成遮罩", p + "-mask.png", "白色为本轮选中的物体"],
+      ["4. 保存裁图", p + "-crop.png", "透明背景，保留作独立资产", true],
+      ["5. 擦除后", p + "-after.png", "将 FLUX 输出融合回全图，再传给下一轮"],
+    ]);
+    renderFigures(fluxSteps, [
+      ["输入 FLUX", p + "-flux-input.png", round.editGuide],
+      ["FLUX 原始输出", p + "-flux-raw.png", round.fluxOutputSize.join(" × ") + "，尚未与原图融合"],
+    ]);
+    document.getElementById("flux-prompt").textContent = round.fluxPrompt;
+    renderFigures(rgbComparison, [
+      ["本次 FLUX", p + "-after.png", "从当前图裁一块，现场编辑再融合"],
+      ["上一版 GPT Image", gptPath + "-after.png", "从此前生成的空桌面截取纹理再融合"],
+    ]);
+    renderFigures(depth, [
+      ["1. 上轮深度", previousDepth, index === 0 ? "来自第 2 阶段的参考帧深度" : "上轮 Prior Depth Anything 补完后的深度"],
+      ["2. 挖洞", pd + "-depth-hole.png", "把遮罩缩放并扩边，再把覆盖的深度清零"],
+      ["3. DA3 新估计", p + "-depth-da3.png", "根据本轮 FLUX 擦除后的照片估计整张深度"],
+      ["4. 深度对齐", pd + "-depth-coarse.png", "用洞外的旧深度校准新估计"],
+      ["5. ViT-B 细化", pd + "-depth-pda.png", "Prior Depth Anything 细化后输出整张深度"],
+      ["6. 合并", pd + "-depth-merged.png", "只替换本轮洞内的深度，洞外保留旧值"],
+    ]);
+    renderFigures(comparison, [
+      ["默认 · Prior Depth Anything", pd + "-depth-merged.png", "先对齐，再细化和回填"],
+      ["DA3 直填", p + "-depth-merged.png", "直接复制同一份 DA3 原始估计"],
+      ["桌面平面", p + "-depth-plane.png", "用第 3 阶段拟合的桌面填洞"],
+    ]);
+    document.getElementById("depth-stats").textContent =
+      "本轮空洞 " + round.holePixels.toLocaleString() + " 像素。洞边深度跳变中位数 DA3 直填 " +
+      round.directBoundaryMedianMm.toFixed(1) + " 毫米 → Prior Depth Anything " +
+      round.pdaBoundaryMedianMm.toFixed(1) + " 毫米。桌面平面 " + round.planeBoundaryMedianMm.toFixed(1) + " 毫米。";
+    document.getElementById("round-arrays").href = pd + "-depth-arrays.npz";
+    document.getElementById("round-direct-arrays").href = p + "-depth-arrays.npz";
+    document.getElementById("gpt-direct-depth").href = gptPath + "-depth-merged.png";
+    document.getElementById("prior-comparison").href = "offline-depth/" + number + "-depth-merged.png";
+  }
+
+  for (const [index, round] of data.rounds.entries()) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = round.round + " · " + round.object;
+    button.addEventListener("click", () => focusRound(index));
+    controls.append(button);
+  }
+  focusRound(0);
+</script>
+</body>
+</html>

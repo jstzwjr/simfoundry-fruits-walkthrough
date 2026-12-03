@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="vckzih">
+  <link name="link_textured_mesh">
+    <inertial>
+      <origin xyz="-0.0024205611337869775 0.001039868144849784 -0.007195244650461543" rpy="-3.1319541511864215 0.0014529495684808664 -1.5779794656957822"/>
+      <mass value="0.12"/>
+      <inertia ixx="0.0003393385015964334" ixy="0.0" ixz="0.0" iyy="0.0006495288874225354" iyz="0.0" izz="0.0009717905260892607"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="shape/visual/teal_tray_vckzih_link_textured_mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </visual>
+    <collision name="link_textured_mesh_collision_0">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_0.obj" scale="0.07553133 0.11608395 0.01535248"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_1">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_1.obj" scale="0.01789623 0.05506245 0.03116266"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_2">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_2.obj" scale="0.02001743 0.0565886  0.03252239"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_3">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_3.obj" scale="0.08512955 0.12374751 0.01393858"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_4">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_4.obj" scale="0.02590819 0.0763848  0.03380224"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_5">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_5.obj" scale="0.02180586 0.03676295 0.03214612"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_6">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_6.obj" scale="0.15011533 0.12012253 0.01214414"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_7">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_7.obj" scale="0.03937885 0.02933264 0.01800573"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_8">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_8.obj" scale="0.03361025 0.0467916  0.00857279"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_9">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_9.obj" scale="0.06207825 0.0319992  0.02036446"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_10">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_10.obj" scale="0.03535884 0.05126658 0.01627552"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_11">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_11.obj" scale="0.01996694 0.075313   0.01902165"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_12">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_12.obj" scale="0.02265934 0.0425895  0.02224646"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_13">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_13.obj" scale="0.04317256 0.02556649 0.02229895"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_14">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_14.obj" scale="0.02097028 0.06169224 0.02238803"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_15">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_15.obj" scale="0.02733272 0.03109743 0.02207079"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_16">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_16.obj" scale="0.04310929 0.02674264 0.02277667"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_17">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_17.obj" scale="0.0384338  0.03321112 0.0225638 "/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_18">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_18.obj" scale="0.0080246  0.05248755 0.02072251"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_19">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_19.obj" scale="0.01502514 0.03729356 0.02070069"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_20">
+      <geometry>
+        <mesh filename="shape/collision/teal_tray_vckzih_link_textured_mesh_collision_20.obj" scale="0.03937885 0.04365337 0.00667461"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+  </link>
+</robot>

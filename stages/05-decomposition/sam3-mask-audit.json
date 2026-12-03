@@ -1,0 +1,74 @@
+[
+  {
+    "name": "teal tray / turquoise tray / teal plate",
+    "sam3_prompt": "teal tray",
+    "confidence": 0.8984375,
+    "mask_pixels": 33847,
+    "pixel_bbox_xyxy": [
+      179,
+      192,
+      435,
+      374
+    ]
+  },
+  {
+    "name": "orange fruit / whole orange / citrus orange",
+    "sam3_prompt": "orange fruit",
+    "confidence": 0.9453125,
+    "mask_pixels": 7231,
+    "pixel_bbox_xyxy": [
+      603,
+      173,
+      697,
+      269
+    ]
+  },
+  {
+    "name": "red apple / apple / red fruit apple",
+    "sam3_prompt": "red apple",
+    "confidence": 0.9609375,
+    "mask_pixels": 9221,
+    "pixel_bbox_xyxy": [
+      653,
+      300,
+      762,
+      408
+    ]
+  },
+  {
+    "name": "orange tray / orange plate / orange dish",
+    "sam3_prompt": "orange tray",
+    "confidence": 0.96875,
+    "mask_pixels": 58350,
+    "pixel_bbox_xyxy": [
+      826,
+      290,
+      1127,
+      530
+    ]
+  },
+  {
+    "name": "yellow banana / banana / curved yellow banana",
+    "sam3_prompt": "yellow banana",
+    "confidence": 0.953125,
+    "mask_pixels": 11628,
+    "pixel_bbox_xyxy": [
+      428,
+      357,
+      548,
+      576
+    ]
+  },
+  {
+    "name": "yellow pear / pear / golden pear",
+    "sam3_prompt": "yellow pear",
+    "confidence": 0.953125,
+    "mask_pixels": 12297,
+    "pixel_bbox_xyxy": [
+      664,
+      494,
+      783,
+      647
+    ]
+  }
+]

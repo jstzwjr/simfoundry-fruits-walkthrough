@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<robot name="obpmqz">
+  <link name="link_textured_mesh">
+    <inertial>
+      <origin xyz="-0.02585692330638426 0.015620851796723175 -0.002667545744904922" rpy="3.103814386962785 0.15106583856215886 -1.8132432554724138"/>
+      <mass value="0.12"/>
+      <inertia ixx="4.230646850753844e-05" ixy="0.0" ixz="0.0" iyy="0.0002756193614674581" iyz="0.0" izz="0.0003012478857196265"/>
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="shape/visual/yellow_banana_obpmqz_link_textured_mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </visual>
+    <collision name="link_textured_mesh_collision_0">
+      <geometry>
+        <mesh filename="shape/collision/yellow_banana_obpmqz_link_textured_mesh_collision_0.obj" scale="0.04853638 0.09332208 0.03742586"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_1">
+      <geometry>
+        <mesh filename="shape/collision/yellow_banana_obpmqz_link_textured_mesh_collision_1.obj" scale="0.04937312 0.03153847 0.03657597"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_2">
+      <geometry>
+        <mesh filename="shape/collision/yellow_banana_obpmqz_link_textured_mesh_collision_2.obj" scale="0.03723108 0.02198543 0.01999576"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+    <collision name="link_textured_mesh_collision_3">
+      <geometry>
+        <mesh filename="shape/collision/yellow_banana_obpmqz_link_textured_mesh_collision_3.obj" scale="0.07461685 0.05495314 0.03744734"/>
+      </geometry>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    </collision>
+  </link>
+</robot>

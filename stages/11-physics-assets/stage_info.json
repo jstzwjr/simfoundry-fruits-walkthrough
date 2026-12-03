@@ -1,0 +1,16 @@
+{
+  "rerun": true,
+  "out_dirname": "s11_sim",
+  "out_dir": "<SimFoundry>/Data/wjr_fruit/s11_sim",
+  "vlm_model": "gemini-3.1-pro-preview",
+  "object_indices": null,
+  "parallel_workers": 2,
+  "collision_method": "coacd",
+  "hull_count": 32,
+  "n_submesh": 10,
+  "success": true,
+  "physical_property_source": "ChatGPT offline estimates from stage-6 object photos and stage-8 reconstructed dimensions",
+  "physical_property_inputs": "physical_estimates.json",
+  "objects_validated_in_pybullet": 6,
+  "visualization": "index.html"
+}

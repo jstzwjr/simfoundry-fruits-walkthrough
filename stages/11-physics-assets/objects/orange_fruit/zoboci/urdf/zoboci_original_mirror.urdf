@@ -1,0 +1,17 @@
+<?xml version="1.0" ?>
+<robot name="zoboci">
+    <link name="link_textured_mesh">
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="shape/visual/orange_fruit_zoboci_link_textured_mesh.obj" scale="1 1 1" />
+            </geometry>
+        </visual>
+        <collision name="link_textured_mesh_collision_0">
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="shape/collision/orange_fruit_zoboci_link_textured_mesh_collision_0.obj" scale="0.06773168256729628 0.06508961204101538 0.060282191529627376" />
+            </geometry>
+        </collision>
+    </link>
+</robot>

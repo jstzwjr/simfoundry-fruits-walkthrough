@@ -1,0 +1,20 @@
+RMBG-2.0, ONNX CPU, local checkpoint
+Processing: /tmp/fruits-stage6.EouhZeIy/product/upsampled/iter_0.png
+  -> Saved: /tmp/fruits-stage6.EouhZeIy/product/upsampled/iter_0_transparent.png
+iter_0 yellow pear: 1024×1536, 前景 37.6%, 最大连通区域 100.0%, 11.61s
+Processing: /tmp/fruits-stage6.EouhZeIy/product/upsampled/iter_1.png
+  -> Saved: /tmp/fruits-stage6.EouhZeIy/product/upsampled/iter_1_transparent.png
+iter_1 yellow banana: 1024×1536, 前景 25.6%, 最大连通区域 100.0%, 10.88s
+Processing: /tmp/fruits-stage6.EouhZeIy/product/upsampled/iter_2.png
+  -> Saved: /tmp/fruits-stage6.EouhZeIy/product/upsampled/iter_2_transparent.png
+iter_2 orange tray: 1254×1254, 前景 43.2%, 最大连通区域 100.0%, 10.74s
+Processing: /tmp/fruits-stage6.EouhZeIy/product/upsampled/iter_3.png
+  -> Saved: /tmp/fruits-stage6.EouhZeIy/product/upsampled/iter_3_transparent.png
+iter_3 red apple: 1254×1254, 前景 54.2%, 最大连通区域 100.0%, 10.63s
+Processing: /tmp/fruits-stage6.EouhZeIy/product/upsampled/iter_4.png
+  -> Saved: /tmp/fruits-stage6.EouhZeIy/product/upsampled/iter_4_transparent.png
+iter_4 teal tray: 1536×1024, 前景 44.2%, 最大连通区域 100.0%, 10.93s
+Processing: /tmp/fruits-stage6.EouhZeIy/product/upsampled/iter_5.png
+  -> Saved: /tmp/fruits-stage6.EouhZeIy/product/upsampled/iter_5_transparent.png
+iter_5 orange fruit: 1254×1254, 前景 51.6%, 最大连通区域 100.0%, 11.09s
+下游 Stage 7 实际发现六份透明 PNG

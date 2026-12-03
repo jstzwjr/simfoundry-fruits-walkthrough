@@ -1,0 +1,6 @@
+iter_0 yellow pear: 1280x720 → 360x540 (portrait 2:3)
+iter_1 yellow banana: 1280x720 → 290x436 (portrait 2:3)
+iter_2 orange tray: 1280x720 → 481x481 (square 1:1)
+iter_3 red apple: 1280x720 → 438x438 (square 1:1)
+iter_4 teal tray: 1280x720 → 579x386 (landscape 3:2)
+iter_5 orange fruit: 1280x720 → 438x438 (square 1:1)

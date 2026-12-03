@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fruits · 第 7 阶段三维网格</title>
+<style>
+:root{color-scheme:light dark;--bg:#f3f1ea;--panel:#fffdf7;--ink:#25251e;--muted:#5e6053;--line:#d8d4c9;--green:#22634d;--active:#fff;--viewer:#e6e6e4}
+@media(prefers-color-scheme:dark){:root{--bg:#22231f;--panel:#292b26;--ink:#f0ece0;--muted:#c1bfb0;--line:#474b41;--green:#a1dfc0;--active:#17352a;--viewer:#343734}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:1200px;margin:auto;padding:35px 24px 56px}
+h1,h2,h3,p,figure,dd{margin:0}
+h1{font-size:clamp(28px,4.7vw,48px);line-height:1.12;letter-spacing:-.035em}
+h2{font-size:1.55rem}h3{font-size:1.05rem}
+p{color:var(--muted)}
+header p{margin-top:9px}
+a{color:var(--green);text-underline-offset:3px}
+button{font:inherit;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:6px;padding:6px 12px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--green);color:var(--active);border-color:var(--green)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+button:disabled{opacity:.6;cursor:default}
+#object-buttons{display:flex;gap:7px;flex-wrap:wrap;margin:16px 0}
+.heading{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.actions{display:flex;gap:12px;align-items:center;font-size:.9rem;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:11px}
+.image,.viewer{display:block;position:relative;overflow:hidden;aspect-ratio:1;border:1px solid var(--line);border-radius:6px;background:var(--viewer)}
+.image,.atlas{background:repeating-conic-gradient(#bcbcb8 0 25%,#e6e6e2 0 50%) 0 0/18px 18px}
+.image img,canvas{width:100%;height:100%;display:block;object-fit:contain}
+canvas{touch-action:none}
+.message{pointer-events:none;position:absolute;inset:0;display:grid;place-items:center;padding:14px;color:var(--muted);font-size:.9rem;text-align:center}
+.message[hidden]{display:none}
+figcaption{font-size:.9rem;margin-top:4px}
+figcaption span{display:block;color:var(--muted)}
+#texture-panel{margin-top:24px}
+.atlas-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px}
+@media(max-width:540px){.atlas-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.atlas{aspect-ratio:1;max-width:280px}
+section+section{margin-top:30px;border-top:1px solid var(--line);padding-top:16px}
+dl{display:grid;gap:9px 17px;grid-template-columns:max-content minmax(0,1fr);font-size:.92rem}
+dt{font-weight:650}dd{color:var(--muted)}
+.small{font-size:.86rem;margin-top:7px}
+@media(max-width:690px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid figure:first-child{grid-column:1/-1}.grid figure:first-child .image{max-width:230px}}
+@media(max-width:410px){main{padding:21px 13px 44px}.grid{grid-template-columns:1fr}.grid figure:first-child{grid-column:auto}dl{grid-template-columns:1fr;gap:4px}}
+</style>
+</head>
+<body><a href="../../index.html" style="display:inline-block;padding:.6rem 1rem;color:#157059">← 返回阶段目录</a>
+<main>
+<header>
+  <h1>Fruits · 第 7 阶段三维网格</h1>
+  <p>混元 3D 先从透明照片生成物体的形状，再把颜色和材质贴到表面。拖动 3D 模型可以看侧面和背面，滚动可以缩放。</p>
+</header>
+<div id="object-buttons" role="group" aria-label="选择物体"></div>
+<section aria-labelledby="object-title">
+  <div class="heading">
+    <h2 id="object-title" aria-live="polite"></h2>
+    <div class="actions">
+      <label><input type="checkbox" id="wireframe"> 线框</label>
+      <button id="reset-view" type="button">重置视角</button>
+    </div>
+  </div>
+  <div class="grid">
+    <figure>
+      <a class="image" id="link-input"><img id="source-image" alt=""></a>
+      <figcaption><strong>1. 透明照片</strong><span>第 6 阶段的输入 PNG</span></figcaption>
+    </figure>
+    <figure>
+      <div class="viewer" id="shape-view">
+        <canvas aria-label="无纹理的三维模型"></canvas><span class="message">正在加载 3D 模型</span>
+      </div>
+      <figcaption><strong>2. 几何网格</strong><span id="shape-stats"></span>
+        <a id="link-obj">OBJ（gzip 压缩）</a> · <a id="link-untextured">无纹理 GLB</a>
+      </figcaption>
+    </figure>
+    <figure>
+      <div class="viewer" id="texture-view">
+        <canvas aria-label="带纹理的三维模型"></canvas><span class="message">正在加载 3D 模型</span>
+      </div>
+      <figcaption><strong>3. 带纹理网格</strong><span id="texture-stats"></span><a id="link-mesh">最终 GLB</a></figcaption>
+    </figure>
+  </div>
+  <p class="small">预览会居中显示模型，并减少灰模的三角面数，方便旋转和查看线框。灰模下方的链接可以打开原始文件。物体在桌面上的尺寸和位置由第 8 阶段估计。</p>
+  <details id="texture-panel" hidden>
+    <summary>查看 GLB 里的颜色和材质贴图</summary>
+    <div class="atlas-grid">
+      <figure><a class="image atlas" id="link-texture"><img id="texture-image" alt="展开后的颜色贴图"></a>
+        <figcaption><strong>颜色</strong><span>把表面不同位置的颜色摊在一张图里</span></figcaption>
+      </figure>
+      <figure><a class="image atlas" id="link-roughness"><img id="roughness-image" alt="粗糙度贴图"></a>
+        <figcaption><strong>粗糙度</strong><span>浅色更粗糙，反光更散</span></figcaption>
+      </figure>
+      <figure><a class="image atlas" id="link-metallic"><img id="metallic-image" alt="金属度贴图"></a>
+        <figcaption><strong>金属度</strong><span>浅色代表更接近金属的反光</span></figcaption>
+      </figure>
+    </div>
+  </details>
+</section>
+<section aria-labelledby="formats-title">
+  <h2 id="formats-title">这些文件装了什么</h2>
+  <dl>
+    <dt>PNG</dt><dd>二维图片。透明通道标出物体外的区域。</dd>
+    <dt>OBJ</dt><dd>三维网格。记录顶点的三维坐标，以及哪些顶点连成一张面。</dd>
+    <dt>无纹理 GLB</dt><dd>同一阶段生成的几何网格，以可直接加载的 3D 二进制格式保存。</dd>
+    <dt>最终 GLB</dt><dd>把三维网格、贴图和材质放在一个文件里，从不同角度仍能看到表面的颜色。</dd>
+    <dt>JPG / PNG 贴图</dt><dd>二维图片。这里的 JPG 装颜色，另外两张灰度 PNG 分别控制反光的粗糙度和金属感。</dd>
+    <dt>MTL</dt><dd>与 OBJ 配套的材质说明，可以指向贴图文件。预览使用已经打包好材质的 GLB。</dd>
+    <dt>JSON</dt><dd>可读的结构化记录，保存每个物体的处理状态和各产物路径等信息。</dd>
+  </dl>
+  <p class="small"><a href="stage_info.json">阶段记录</a> · <a href="preview/stats.json">网格统计</a> · <a href="logs/stage7.log">运行日志</a></p>
+</section>
+<noscript><p>启用 JavaScript 后可以旋转 3D 模型。</p></noscript>
+</main>
+<script type="application/json" id="stage7-data">{"objects": [{"id": "iter_0", "label": "梨", "category": "yellow pear", "image": "preview/inputs/iter_0_transparent.png", "obj": "shape/hunyuan/iter_0_shape.obj", "untextured": "textured_mesh/hunyuan/iter_0_mesh_untextured.glb", "mesh": "textured_mesh/hunyuan/iter_0_mesh.glb", "shapeFaces": 1384164, "meshFaces": 40000, "previewShapeFaces": 11999, "baseColor": "preview/iter_0_basecolor.jpg", "roughness": "preview/iter_0_roughness.png", "metallic": "preview/iter_0_metallic.png", "shapePreview": "preview/iter_0_shape.js", "texturePreview": "preview/iter_0_texture.js"}, {"id": "iter_1", "label": "香蕉", "category": "yellow banana", "image": "preview/inputs/iter_1_transparent.png", "obj": "shape/hunyuan/iter_1_shape.obj", "untextured": "textured_mesh/hunyuan/iter_1_mesh_untextured.glb", "mesh": "textured_mesh/hunyuan/iter_1_mesh.glb", "shapeFaces": 523388, "meshFaces": 40000, "previewShapeFaces": 11999, "baseColor": "preview/iter_1_basecolor.jpg", "roughness": "preview/iter_1_roughness.png", "metallic": "preview/iter_1_metallic.png", "shapePreview": "preview/iter_1_shape.js", "texturePreview": "preview/iter_1_texture.js"}, {"id": "iter_2", "label": "橙色托盘", "category": "orange tray", "image": "preview/inputs/iter_2_transparent.png", "obj": "shape/hunyuan/iter_2_shape.obj", "untextured": "textured_mesh/hunyuan/iter_2_mesh_untextured.glb", "mesh": "textured_mesh/hunyuan/iter_2_mesh.glb", "shapeFaces": 1266000, "meshFaces": 40000, "previewShapeFaces": 12000, "baseColor": "preview/iter_2_basecolor.jpg", "roughness": "preview/iter_2_roughness.png", "metallic": "preview/iter_2_metallic.png", "shapePreview": "preview/iter_2_shape.js", "texturePreview": "preview/iter_2_texture.js"}, {"id": "iter_3", "label": "红苹果", "category": "red apple", "image": "preview/inputs/iter_3_transparent.png", "obj": "shape/hunyuan/iter_3_shape.obj", "untextured": "textured_mesh/hunyuan/iter_3_mesh_untextured.glb", "mesh": "textured_mesh/hunyuan/iter_3_mesh.glb", "shapeFaces": 2354308, "meshFaces": 40000, "previewShapeFaces": 12000, "baseColor": "preview/iter_3_basecolor.jpg", "roughness": "preview/iter_3_roughness.png", "metallic": "preview/iter_3_metallic.png", "shapePreview": "preview/iter_3_shape.js", "texturePreview": "preview/iter_3_texture.js"}, {"id": "iter_4", "label": "青色托盘", "category": "teal tray", "image": "preview/inputs/iter_4_transparent.png", "obj": "shape/hunyuan/iter_4_shape.obj", "untextured": "textured_mesh/hunyuan/iter_4_mesh_untextured.glb", "mesh": "textured_mesh/hunyuan/iter_4_mesh.glb", "shapeFaces": 1046220, "meshFaces": 40000, "previewShapeFaces": 12000, "baseColor": "preview/iter_4_basecolor.jpg", "roughness": "preview/iter_4_roughness.png", "metallic": "preview/iter_4_metallic.png", "shapePreview": "preview/iter_4_shape.js", "texturePreview": "preview/iter_4_texture.js"}, {"id": "iter_5", "label": "橙子", "category": "orange fruit", "image": "preview/inputs/iter_5_transparent.png", "obj": "shape/hunyuan/iter_5_shape.obj", "untextured": "textured_mesh/hunyuan/iter_5_mesh_untextured.glb", "mesh": "textured_mesh/hunyuan/iter_5_mesh.glb", "shapeFaces": 2578968, "meshFaces": 40000, "previewShapeFaces": 12000, "baseColor": "preview/iter_5_basecolor.jpg", "roughness": "preview/iter_5_roughness.png", "metallic": "preview/iter_5_metallic.png", "shapePreview": "preview/iter_5_shape.js", "texturePreview": "preview/iter_5_texture.js"}]}</script>
+<script src="viewer.js"></script>
+</body>
+</html>

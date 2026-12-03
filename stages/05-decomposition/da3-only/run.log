@@ -1,0 +1,37 @@
+FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+完成 RGB 轮次 1 yellow pear
+完成 RGB 轮次 2 yellow banana
+完成 RGB 轮次 3 orange tray
+完成 RGB 轮次 4 red apple
+完成 RGB 轮次 5 teal tray
+完成 RGB 轮次 6 orange fruit
+[93m[WARN ] Dependency `gsplat` is required for rendering 3DGS. Install via: pip install git+https://github.com/nerfstudio-project/gsplat.git@0b4dddf04cb687367602c01196913cde6a743d70[0m
+[DA3] 加载模型：<模型目录>/depth-anything/DA3NESTED-GIANT-LARGE-1.1
+[97m[INFO ] using SwiGLU layer as FFN[0m
+[97m[INFO ] using MLP layer as FFN[0m
+Loading weights from local directory
+[97m[INFO ] Processed Images Done taking 0.005755424499511719 seconds. Shape:  torch.Size([1, 3, 280, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.21959686279296875 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.000324249267578125 seconds[0m
+完成深度轮次 1 2578
+[97m[INFO ] Processed Images Done taking 0.0058746337890625 seconds. Shape:  torch.Size([1, 3, 280, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.13804054260253906 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00029778480529785156 seconds[0m
+完成深度轮次 2 2915
+[97m[INFO ] Processed Images Done taking 0.005878448486328125 seconds. Shape:  torch.Size([1, 3, 280, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.1339871883392334 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0003287792205810547 seconds[0m
+完成深度轮次 3 9135
+[97m[INFO ] Processed Images Done taking 0.00554656982421875 seconds. Shape:  torch.Size([1, 3, 280, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.13376092910766602 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00029277801513671875 seconds[0m
+完成深度轮次 4 1972
+[97m[INFO ] Processed Images Done taking 0.004841327667236328 seconds. Shape:  torch.Size([1, 3, 280, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.1338045597076416 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.0003216266632080078 seconds[0m
+完成深度轮次 5 5755
+[97m[INFO ] Processed Images Done taking 0.005604267120361328 seconds. Shape:  torch.Size([1, 3, 280, 504])[0m
+[97m[INFO ] Model Forward Pass Done. Time: 0.13355231285095215 seconds[0m
+[97m[INFO ] Conversion to Prediction Done. Time: 0.00029659271240234375 seconds[0m
+完成深度轮次 6 1634
+PDA 未导入、未初始化、未运行；六轮输入输出均已保存

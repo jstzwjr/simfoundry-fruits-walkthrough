@@ -1,0 +1,17 @@
+{
+    "rerun": true,
+    "out_dirname": "s7_mesh",
+    "out_dir": "<SimFoundry>/Data/wjr_fruit/s7_mesh",
+    "generate_shape": true,
+    "generate_texture": true,
+    "shape_model": "hunyuan",
+    "texture_model": "hunyuan",
+    "save_intermediates": true,
+    "low_vram": true,
+    "object_indices": null,
+    "generation_kwargs": {},
+    "success": true,
+    "n_jobs": 6,
+    "failed_jobs": [],
+    "requested_indices": null
+}

@@ -1,0 +1,31 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "tfwqyz"
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    upAxis = "Z"
+)
+
+over "tfwqyz" (
+    prepend apiSchemas = ["IsaacRobotAPI"]
+)
+{
+    rel isaac:physics:robotJoints
+    prepend rel isaac:physics:robotLinks = </tfwqyz/Geometry/link_textured_mesh>
+    token isaac:robotType = "Default"
+
+    over "Geometry"
+    {
+        over "link_textured_mesh" (
+            prepend apiSchemas = ["IsaacLinkAPI"]
+        )
+        {
+        }
+    }
+}
+

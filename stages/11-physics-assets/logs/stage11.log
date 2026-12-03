@@ -1,0 +1,424 @@
+Error importing diffusers, due to error: 
+
+No module named 'diffusers'
+
+iter_0 ChatGPT offline estimates: {'mass': 0.17, 'friction': 0.4}
+[2026-12-01 21:51:28.963] [CoACD] [info] threshold               0.05
+[2026-12-01 21:51:28.963] [CoACD] [info] max # convex hull       32
+[2026-12-01 21:51:28.963] [CoACD] [info] preprocess mode         auto
+[2026-12-01 21:51:28.963] [CoACD] [info] preprocess resolution   50
+[2026-12-01 21:51:28.963] [CoACD] [info] pca                     false
+[2026-12-01 21:51:28.963] [CoACD] [info] mcts max depth          3
+[2026-12-01 21:51:28.963] [CoACD] [info] mcts nodes              20
+[2026-12-01 21:51:28.963] [CoACD] [info] mcts iterations         150
+[2026-12-01 21:51:28.963] [CoACD] [info] merge                   true
+[2026-12-01 21:51:28.963] [CoACD] [info] decimate                true
+[2026-12-01 21:51:28.963] [CoACD] [info] max_ch_vertex           60
+[2026-12-01 21:51:28.963] [CoACD] [info] extrude                 false
+[2026-12-01 21:51:28.963] [CoACD] [info] extrude margin          0.01
+[2026-12-01 21:51:28.963] [CoACD] [info] approximate mode        ch
+[2026-12-01 21:51:28.963] [CoACD] [info] seed                    0
+[2026-12-01 21:51:28.964] [CoACD] [info]  - Manifold Check
+[2026-12-01 21:51:28.992] [CoACD] [info] 	Unclosed mesh
+[2026-12-01 21:51:28.992] [CoACD] [info] Manifold Check Time: 0.027809s
+[2026-12-01 21:51:28.994] [CoACD] [info] Mesh Manifoldness: false
+[2026-12-01 21:51:28.996] [CoACD] [info]  - Preprocess
+[2026-12-01 21:51:28.996] [CoACD] [info] Preprocess resolution: 50
+[2026-12-01 21:51:29.053] [CoACD] [info] Preprocess Time: 0.762912s
+[2026-12-01 21:51:29.053] [CoACD] [info] # Points: 26008
+[2026-12-01 21:51:29.053] [CoACD] [info] # Triangles: 52012
+[2026-12-01 21:51:29.053] [CoACD] [info]  - Decomposition (MCTS)
+[2026-12-01 21:51:29.053] [CoACD] [info] iter 0 ---- waiting pool: 1
+[2026-12-01 21:51:29.053] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:51:40.107] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:51:40.108] [CoACD] [info] iter 1 ---- waiting pool: 2
+[2026-12-01 21:51:40.108] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:51:40.108] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:51:52.313] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:51:52.313] [CoACD] [info] iter 2 ---- waiting pool: 2
+[2026-12-01 21:51:52.313] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:51:52.313] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:51:54.037] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:51:54.037] [CoACD] [info] iter 3 ---- waiting pool: 2
+[2026-12-01 21:51:54.037] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:51:54.037] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:51:54.056] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:51:54.056] [CoACD] [info]  - Merge Convex Hulls
+[2026-12-01 21:51:54.159] [CoACD] [info]  - Simplify Convex Hulls
+[2026-12-01 21:52:48.620] [CoACD] [info] Compute Time: 79.56673984997906s
+[2026-12-01 21:52:48.620] [CoACD] [info] # Convex Hulls: 4
+URDF generation complete!
+Copying URDF to dataset root <SimFoundry>/Data/wjr_fruit/s11_sim...
+Recording object metadata from URDF...
+
+Processing URDF complete! Final URDF located at:
+
+<SimFoundry>/Data/wjr_fruit/s11_sim/objects/yellow_pear/tfwqyz/urdf/tfwqyz_original_mirror.urdf
+
+Copied final URDF at <SimFoundry>/Data/wjr_fruit/s11_sim/objects/yellow_pear/tfwqyz/urdf/tfwqyz_original_mirror.urdf to <SimFoundry>/Data/wjr_fruit/s11_sim/objects/yellow_pear/tfwqyz/urdf/tfwqyz.urdf
+Computing inertias for given mass: 0.17 kg
+iter_1 ChatGPT offline estimates: {'mass': 0.12, 'friction': 0.4}
+[2026-12-01 21:52:50.761] [CoACD] [info] threshold               0.05
+[2026-12-01 21:52:50.761] [CoACD] [info] max # convex hull       32
+[2026-12-01 21:52:50.761] [CoACD] [info] preprocess mode         auto
+[2026-12-01 21:52:50.761] [CoACD] [info] preprocess resolution   50
+[2026-12-01 21:52:50.761] [CoACD] [info] pca                     false
+[2026-12-01 21:52:50.761] [CoACD] [info] mcts max depth          3
+[2026-12-01 21:52:50.761] [CoACD] [info] mcts nodes              20
+[2026-12-01 21:52:50.761] [CoACD] [info] mcts iterations         150
+[2026-12-01 21:52:50.761] [CoACD] [info] merge                   true
+[2026-12-01 21:52:50.761] [CoACD] [info] decimate                true
+[2026-12-01 21:52:50.761] [CoACD] [info] max_ch_vertex           60
+[2026-12-01 21:52:50.761] [CoACD] [info] extrude                 false
+[2026-12-01 21:52:50.761] [CoACD] [info] extrude margin          0.01
+[2026-12-01 21:52:50.761] [CoACD] [info] approximate mode        ch
+[2026-12-01 21:52:50.761] [CoACD] [info] seed                    0
+[2026-12-01 21:52:50.763] [CoACD] [info]  - Manifold Check
+[2026-12-01 21:52:50.790] [CoACD] [info] 	Unclosed mesh
+[2026-12-01 21:52:50.790] [CoACD] [info] Manifold Check Time: 0.026957s
+[2026-12-01 21:52:50.791] [CoACD] [info] Mesh Manifoldness: false
+[2026-12-01 21:52:50.793] [CoACD] [info]  - Preprocess
+[2026-12-01 21:52:50.793] [CoACD] [info] Preprocess resolution: 50
+[2026-12-01 21:52:50.831] [CoACD] [info] Preprocess Time: 0.513131s
+[2026-12-01 21:52:50.832] [CoACD] [info] # Points: 10584
+[2026-12-01 21:52:50.832] [CoACD] [info] # Triangles: 21164
+[2026-12-01 21:52:50.832] [CoACD] [info]  - Decomposition (MCTS)
+[2026-12-01 21:52:50.832] [CoACD] [info] iter 0 ---- waiting pool: 1
+[2026-12-01 21:52:50.832] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:52:55.539] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:52:55.539] [CoACD] [info] iter 1 ---- waiting pool: 2
+[2026-12-01 21:52:55.539] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:52:55.539] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:52:58.382] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:52:58.382] [CoACD] [info] iter 2 ---- waiting pool: 4
+[2026-12-01 21:52:58.382] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:52:58.382] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:52:58.382] [CoACD] [info] Processing [75.0%]
+[2026-12-01 21:52:58.408] [CoACD] [info] Processing [25.0%]
+[2026-12-01 21:52:58.418] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:52:58.418] [CoACD] [info]  - Merge Convex Hulls
+[2026-12-01 21:52:58.469] [CoACD] [info]  - Simplify Convex Hulls
+[2026-12-01 21:53:00.317] [CoACD] [info] Compute Time: 9.485620393999852s
+[2026-12-01 21:53:00.317] [CoACD] [info] # Convex Hulls: 4
+URDF generation complete!
+Copying URDF to dataset root <SimFoundry>/Data/wjr_fruit/s11_sim...
+Recording object metadata from URDF...
+
+Processing URDF complete! Final URDF located at:
+
+<SimFoundry>/Data/wjr_fruit/s11_sim/objects/yellow_banana/obpmqz/urdf/obpmqz_original_mirror.urdf
+
+Copied final URDF at <SimFoundry>/Data/wjr_fruit/s11_sim/objects/yellow_banana/obpmqz/urdf/obpmqz_original_mirror.urdf to <SimFoundry>/Data/wjr_fruit/s11_sim/objects/yellow_banana/obpmqz/urdf/obpmqz.urdf
+Computing inertias for given mass: 0.12 kg
+iter_2 ChatGPT offline estimates: {'mass': 0.1, 'friction': 0.3}
+[2026-12-01 21:53:02.529] [CoACD] [info] threshold               0.05
+[2026-12-01 21:53:02.529] [CoACD] [info] max # convex hull       32
+[2026-12-01 21:53:02.529] [CoACD] [info] preprocess mode         auto
+[2026-12-01 21:53:02.529] [CoACD] [info] preprocess resolution   50
+[2026-12-01 21:53:02.529] [CoACD] [info] pca                     false
+[2026-12-01 21:53:02.529] [CoACD] [info] mcts max depth          3
+[2026-12-01 21:53:02.529] [CoACD] [info] mcts nodes              20
+[2026-12-01 21:53:02.529] [CoACD] [info] mcts iterations         150
+[2026-12-01 21:53:02.529] [CoACD] [info] merge                   true
+[2026-12-01 21:53:02.529] [CoACD] [info] decimate                true
+[2026-12-01 21:53:02.529] [CoACD] [info] max_ch_vertex           60
+[2026-12-01 21:53:02.529] [CoACD] [info] extrude                 false
+[2026-12-01 21:53:02.529] [CoACD] [info] extrude margin          0.01
+[2026-12-01 21:53:02.529] [CoACD] [info] approximate mode        ch
+[2026-12-01 21:53:02.529] [CoACD] [info] seed                    0
+[2026-12-01 21:53:02.530] [CoACD] [info]  - Manifold Check
+[2026-12-01 21:53:02.559] [CoACD] [info] 	Unclosed mesh
+[2026-12-01 21:53:02.559] [CoACD] [info] Manifold Check Time: 0.028684s
+[2026-12-01 21:53:02.561] [CoACD] [info] Mesh Manifoldness: false
+[2026-12-01 21:53:02.563] [CoACD] [info]  - Preprocess
+[2026-12-01 21:53:02.563] [CoACD] [info] Preprocess resolution: 50
+[2026-12-01 21:53:02.617] [CoACD] [info] Preprocess Time: 0.690287s
+[2026-12-01 21:53:02.617] [CoACD] [info] # Points: 23794
+[2026-12-01 21:53:02.617] [CoACD] [info] # Triangles: 47584
+[2026-12-01 21:53:02.617] [CoACD] [info]  - Decomposition (MCTS)
+[2026-12-01 21:53:02.617] [CoACD] [info] iter 0 ---- waiting pool: 1
+[2026-12-01 21:53:02.617] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:53:10.458] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:53:10.458] [CoACD] [info] iter 1 ---- waiting pool: 2
+[2026-12-01 21:53:10.458] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:53:10.459] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:53:14.764] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:53:14.764] [CoACD] [info] iter 2 ---- waiting pool: 4
+[2026-12-01 21:53:14.764] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:53:14.764] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:53:14.764] [CoACD] [info] Processing [75.0%]
+[2026-12-01 21:53:17.212] [CoACD] [info] Processing [25.0%]
+[2026-12-01 21:53:19.666] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:53:19.666] [CoACD] [info] iter 3 ---- waiting pool: 8
+[2026-12-01 21:53:19.666] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:53:19.666] [CoACD] [info] Processing [37.5%]
+[2026-12-01 21:53:19.666] [CoACD] [info] Processing [75.0%]
+[2026-12-01 21:53:19.681] [CoACD] [info] Processing [12.5%]
+[2026-12-01 21:53:19.683] [CoACD] [info] Processing [87.5%]
+[2026-12-01 21:53:21.048] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:53:21.063] [CoACD] [info] Processing [62.5%]
+[2026-12-01 21:53:21.208] [CoACD] [info] Processing [25.0%]
+[2026-12-01 21:53:22.593] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:53:22.593] [CoACD] [info] iter 4 ---- waiting pool: 8
+[2026-12-01 21:53:22.593] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:53:22.593] [CoACD] [info] Processing [75.0%]
+[2026-12-01 21:53:22.593] [CoACD] [info] Processing [37.5%]
+[2026-12-01 21:53:23.516] [CoACD] [info] Processing [87.5%]
+[2026-12-01 21:53:23.552] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:53:23.668] [CoACD] [info] Processing [12.5%]
+[2026-12-01 21:53:24.623] [CoACD] [info] Processing [62.5%]
+[2026-12-01 21:53:24.660] [CoACD] [info] Processing [25.0%]
+[2026-12-01 21:53:25.596] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:53:25.596] [CoACD] [info] iter 5 ---- waiting pool: 16
+[2026-12-01 21:53:25.596] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:53:25.596] [CoACD] [info] Processing [37.5%]
+[2026-12-01 21:53:25.601] [CoACD] [info] Processing [75.0%]
+[2026-12-01 21:53:25.606] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:53:25.611] [CoACD] [info] Processing [87.5%]
+[2026-12-01 21:53:25.617] [CoACD] [info] Processing [62.5%]
+[2026-12-01 21:53:27.006] [CoACD] [info] Processing [12.5%]
+[2026-12-01 21:53:28.302] [CoACD] [info] Processing [25.0%]
+[2026-12-01 21:53:28.311] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:53:28.311] [CoACD] [info] iter 6 ---- waiting pool: 10
+[2026-12-01 21:53:28.311] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:53:28.311] [CoACD] [info] Processing [40.0%]
+[2026-12-01 21:53:28.316] [CoACD] [info] Processing [80.0%]
+[2026-12-01 21:53:28.320] [CoACD] [info] Processing [60.0%]
+[2026-12-01 21:53:28.320] [CoACD] [info] Processing [20.0%]
+[2026-12-01 21:53:28.328] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:53:28.328] [CoACD] [info]  - Merge Convex Hulls
+[2026-12-01 21:53:28.839] [CoACD] [info]  - Simplify Convex Hulls
+[2026-12-01 21:53:30.165] [CoACD] [info] Compute Time: 27.54745864198776s
+[2026-12-01 21:53:30.165] [CoACD] [info] # Convex Hulls: 25
+URDF generation complete!
+Copying URDF to dataset root <SimFoundry>/Data/wjr_fruit/s11_sim...
+Recording object metadata from URDF...
+
+Processing URDF complete! Final URDF located at:
+
+<SimFoundry>/Data/wjr_fruit/s11_sim/objects/orange_tray/vyephz/urdf/vyephz_original_mirror.urdf
+
+Copied final URDF at <SimFoundry>/Data/wjr_fruit/s11_sim/objects/orange_tray/vyephz/urdf/vyephz_original_mirror.urdf to <SimFoundry>/Data/wjr_fruit/s11_sim/objects/orange_tray/vyephz/urdf/vyephz.urdf
+Computing inertias for given mass: 0.1 kg
+iter_3 ChatGPT offline estimates: {'mass': 0.16, 'friction': 0.4}
+[2026-12-01 21:53:32.024] [CoACD] [info] threshold               0.05
+[2026-12-01 21:53:32.024] [CoACD] [info] max # convex hull       32
+[2026-12-01 21:53:32.024] [CoACD] [info] preprocess mode         auto
+[2026-12-01 21:53:32.024] [CoACD] [info] preprocess resolution   50
+[2026-12-01 21:53:32.024] [CoACD] [info] pca                     false
+[2026-12-01 21:53:32.024] [CoACD] [info] mcts max depth          3
+[2026-12-01 21:53:32.024] [CoACD] [info] mcts nodes              20
+[2026-12-01 21:53:32.024] [CoACD] [info] mcts iterations         150
+[2026-12-01 21:53:32.024] [CoACD] [info] merge                   true
+[2026-12-01 21:53:32.024] [CoACD] [info] decimate                true
+[2026-12-01 21:53:32.024] [CoACD] [info] max_ch_vertex           60
+[2026-12-01 21:53:32.024] [CoACD] [info] extrude                 false
+[2026-12-01 21:53:32.024] [CoACD] [info] extrude margin          0.01
+[2026-12-01 21:53:32.024] [CoACD] [info] approximate mode        ch
+[2026-12-01 21:53:32.024] [CoACD] [info] seed                    0
+[2026-12-01 21:53:32.025] [CoACD] [info]  - Manifold Check
+[2026-12-01 21:53:32.054] [CoACD] [info] 	Unclosed mesh
+[2026-12-01 21:53:32.054] [CoACD] [info] Manifold Check Time: 0.028558s
+[2026-12-01 21:53:32.056] [CoACD] [info] Mesh Manifoldness: false
+[2026-12-01 21:53:32.058] [CoACD] [info]  - Preprocess
+[2026-12-01 21:53:32.058] [CoACD] [info] Preprocess resolution: 50
+[2026-12-01 21:53:32.133] [CoACD] [info] Preprocess Time: 0.97398s
+[2026-12-01 21:53:32.133] [CoACD] [info] # Points: 43744
+[2026-12-01 21:53:32.133] [CoACD] [info] # Triangles: 87480
+[2026-12-01 21:53:32.133] [CoACD] [info]  - Decomposition (MCTS)
+[2026-12-01 21:53:32.133] [CoACD] [info] iter 0 ---- waiting pool: 1
+[2026-12-01 21:53:32.133] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:53:50.791] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:53:50.791] [CoACD] [info] iter 1 ---- waiting pool: 2
+[2026-12-01 21:53:50.791] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:53:50.791] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:54:10.776] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:54:10.776] [CoACD] [info] iter 2 ---- waiting pool: 4
+[2026-12-01 21:54:10.776] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:54:10.776] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:54:10.776] [CoACD] [info] Processing [75.0%]
+[2026-12-01 21:54:21.549] [CoACD] [info] Processing [25.0%]
+[2026-12-01 21:54:31.148] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:54:31.148] [CoACD] [info] iter 3 ---- waiting pool: 4
+[2026-12-01 21:54:31.148] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:54:31.148] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:54:31.148] [CoACD] [info] Processing [75.0%]
+[2026-12-01 21:54:37.087] [CoACD] [info] Processing [25.0%]
+[2026-12-01 21:54:43.100] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:54:43.101] [CoACD] [info] iter 4 ---- waiting pool: 8
+[2026-12-01 21:54:43.101] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:54:43.101] [CoACD] [info] Processing [75.0%]
+[2026-12-01 21:54:43.101] [CoACD] [info] Processing [37.5%]
+[2026-12-01 21:54:45.097] [CoACD] [info] Processing [87.5%]
+[2026-12-01 21:54:45.934] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:54:45.995] [CoACD] [info] Processing [62.5%]
+[2026-12-01 21:54:49.089] [CoACD] [info] Processing [12.5%]
+[2026-12-01 21:54:51.853] [CoACD] [info] Processing [25.0%]
+[2026-12-01 21:54:51.924] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:54:51.924] [CoACD] [info] iter 5 ---- waiting pool: 12
+[2026-12-01 21:54:51.924] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:54:51.924] [CoACD] [info] Processing [66.7%]
+[2026-12-01 21:54:51.924] [CoACD] [info] Processing [33.3%]
+[2026-12-01 21:54:51.949] [CoACD] [info] Processing [83.3%]
+[2026-12-01 21:54:52.005] [CoACD] [info] Processing [16.7%]
+[2026-12-01 21:54:53.864] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:54:58.285] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:54:58.285] [CoACD] [info] iter 6 ---- waiting pool: 8
+[2026-12-01 21:54:58.285] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:54:58.285] [CoACD] [info] Processing [37.5%]
+[2026-12-01 21:54:58.285] [CoACD] [info] Processing [75.0%]
+[2026-12-01 21:54:58.291] [CoACD] [info] Processing [12.5%]
+[2026-12-01 21:54:58.295] [CoACD] [info] Processing [25.0%]
+[2026-12-01 21:54:58.307] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:54:58.325] [CoACD] [info] Processing [62.5%]
+[2026-12-01 21:54:59.275] [CoACD] [info] Processing [87.5%]
+[2026-12-01 21:54:59.339] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:54:59.339] [CoACD] [info] iter 7 ---- waiting pool: 2
+[2026-12-01 21:54:59.339] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:54:59.339] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:54:59.356] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:54:59.356] [CoACD] [info]  - Merge Convex Hulls
+[2026-12-01 21:55:00.759] [CoACD] [info]  - Simplify Convex Hulls
+[2026-12-01 21:55:36.760] [CoACD] [info] Compute Time: 124.62680871400516s
+[2026-12-01 21:55:36.760] [CoACD] [info] # Convex Hulls: 16
+URDF generation complete!
+Copying URDF to dataset root <SimFoundry>/Data/wjr_fruit/s11_sim...
+Recording object metadata from URDF...
+
+Processing URDF complete! Final URDF located at:
+
+<SimFoundry>/Data/wjr_fruit/s11_sim/objects/red_apple/ytzkfc/urdf/ytzkfc_original_mirror.urdf
+
+Copied final URDF at <SimFoundry>/Data/wjr_fruit/s11_sim/objects/red_apple/ytzkfc/urdf/ytzkfc_original_mirror.urdf to <SimFoundry>/Data/wjr_fruit/s11_sim/objects/red_apple/ytzkfc/urdf/ytzkfc.urdf
+Computing inertias for given mass: 0.16 kg
+iter_4 ChatGPT offline estimates: {'mass': 0.12, 'friction': 0.3}
+[2026-12-01 21:55:38.875] [CoACD] [info] threshold               0.05
+[2026-12-01 21:55:38.875] [CoACD] [info] max # convex hull       32
+[2026-12-01 21:55:38.875] [CoACD] [info] preprocess mode         auto
+[2026-12-01 21:55:38.875] [CoACD] [info] preprocess resolution   50
+[2026-12-01 21:55:38.875] [CoACD] [info] pca                     false
+[2026-12-01 21:55:38.875] [CoACD] [info] mcts max depth          3
+[2026-12-01 21:55:38.875] [CoACD] [info] mcts nodes              20
+[2026-12-01 21:55:38.875] [CoACD] [info] mcts iterations         150
+[2026-12-01 21:55:38.875] [CoACD] [info] merge                   true
+[2026-12-01 21:55:38.875] [CoACD] [info] decimate                true
+[2026-12-01 21:55:38.875] [CoACD] [info] max_ch_vertex           60
+[2026-12-01 21:55:38.875] [CoACD] [info] extrude                 false
+[2026-12-01 21:55:38.875] [CoACD] [info] extrude margin          0.01
+[2026-12-01 21:55:38.875] [CoACD] [info] approximate mode        ch
+[2026-12-01 21:55:38.875] [CoACD] [info] seed                    0
+[2026-12-01 21:55:38.877] [CoACD] [info]  - Manifold Check
+[2026-12-01 21:55:38.907] [CoACD] [info] 	Unclosed mesh
+[2026-12-01 21:55:38.907] [CoACD] [info] Manifold Check Time: 0.030258s
+[2026-12-01 21:55:38.909] [CoACD] [info] Mesh Manifoldness: false
+[2026-12-01 21:55:38.911] [CoACD] [info]  - Preprocess
+[2026-12-01 21:55:38.911] [CoACD] [info] Preprocess resolution: 50
+[2026-12-01 21:55:38.957] [CoACD] [info] Preprocess Time: 0.623082s
+[2026-12-01 21:55:38.958] [CoACD] [info] # Points: 19936
+[2026-12-01 21:55:38.958] [CoACD] [info] # Triangles: 39868
+[2026-12-01 21:55:38.958] [CoACD] [info]  - Decomposition (MCTS)
+[2026-12-01 21:55:38.958] [CoACD] [info] iter 0 ---- waiting pool: 1
+[2026-12-01 21:55:38.958] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:55:45.285] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:55:45.285] [CoACD] [info] iter 1 ---- waiting pool: 2
+[2026-12-01 21:55:45.285] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:55:45.286] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:55:48.884] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:55:48.885] [CoACD] [info] iter 2 ---- waiting pool: 4
+[2026-12-01 21:55:48.885] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:55:48.885] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:55:48.885] [CoACD] [info] Processing [75.0%]
+[2026-12-01 21:55:51.162] [CoACD] [info] Processing [25.0%]
+[2026-12-01 21:55:53.141] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:55:53.141] [CoACD] [info] iter 3 ---- waiting pool: 8
+[2026-12-01 21:55:53.141] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:55:53.141] [CoACD] [info] Processing [37.5%]
+[2026-12-01 21:55:53.141] [CoACD] [info] Processing [75.0%]
+[2026-12-01 21:55:54.240] [CoACD] [info] Processing [12.5%]
+[2026-12-01 21:55:54.530] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:55:54.615] [CoACD] [info] Processing [87.5%]
+[2026-12-01 21:55:55.730] [CoACD] [info] Processing [62.5%]
+[2026-12-01 21:55:56.139] [CoACD] [info] Processing [25.0%]
+[2026-12-01 21:55:57.231] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:55:57.231] [CoACD] [info] iter 4 ---- waiting pool: 14
+[2026-12-01 21:55:57.231] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:55:57.231] [CoACD] [info] Processing [71.4%]
+[2026-12-01 21:55:57.242] [CoACD] [info] Processing [14.3%]
+[2026-12-01 21:55:58.056] [CoACD] [info] Processing [85.7%]
+[2026-12-01 21:55:58.092] [CoACD] [info] Processing [42.9%]
+[2026-12-01 21:55:58.102] [CoACD] [info] Processing [57.1%]
+[2026-12-01 21:55:58.105] [CoACD] [info] Processing [28.6%]
+[2026-12-01 21:55:59.146] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:55:59.146] [CoACD] [info] iter 5 ---- waiting pool: 12
+[2026-12-01 21:55:59.146] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:55:59.146] [CoACD] [info] Processing [66.7%]
+[2026-12-01 21:55:59.146] [CoACD] [info] Processing [33.3%]
+[2026-12-01 21:55:59.155] [CoACD] [info] Processing [83.3%]
+[2026-12-01 21:55:59.158] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:55:59.642] [CoACD] [info] Processing [16.7%]
+[2026-12-01 21:56:01.069] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:56:01.069] [CoACD] [info] iter 6 ---- waiting pool: 6
+[2026-12-01 21:56:01.069] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:56:01.069] [CoACD] [info] Processing [66.7%]
+[2026-12-01 21:56:01.069] [CoACD] [info] Processing [33.3%]
+[2026-12-01 21:56:01.074] [CoACD] [info] Processing [16.7%]
+[2026-12-01 21:56:01.074] [CoACD] [info] Processing [83.3%]
+[2026-12-01 21:56:01.074] [CoACD] [info] Processing [50.0%]
+[2026-12-01 21:56:01.079] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:56:01.079] [CoACD] [info]  - Merge Convex Hulls
+[2026-12-01 21:56:01.891] [CoACD] [info]  - Simplify Convex Hulls
+[2026-12-01 21:56:02.536] [CoACD] [info] Compute Time: 23.57777963904664s
+[2026-12-01 21:56:02.536] [CoACD] [info] # Convex Hulls: 21
+URDF generation complete!
+Copying URDF to dataset root <SimFoundry>/Data/wjr_fruit/s11_sim...
+Recording object metadata from URDF...
+
+Processing URDF complete! Final URDF located at:
+
+<SimFoundry>/Data/wjr_fruit/s11_sim/objects/teal_tray/vckzih/urdf/vckzih_original_mirror.urdf
+
+Copied final URDF at <SimFoundry>/Data/wjr_fruit/s11_sim/objects/teal_tray/vckzih/urdf/vckzih_original_mirror.urdf to <SimFoundry>/Data/wjr_fruit/s11_sim/objects/teal_tray/vckzih/urdf/vckzih.urdf
+Computing inertias for given mass: 0.12 kg
+iter_5 ChatGPT offline estimates: {'mass': 0.17, 'friction': 0.45}
+[2026-12-01 21:56:04.343] [CoACD] [info] threshold               0.05
+[2026-12-01 21:56:04.343] [CoACD] [info] max # convex hull       32
+[2026-12-01 21:56:04.343] [CoACD] [info] preprocess mode         auto
+[2026-12-01 21:56:04.343] [CoACD] [info] preprocess resolution   50
+[2026-12-01 21:56:04.343] [CoACD] [info] pca                     false
+[2026-12-01 21:56:04.343] [CoACD] [info] mcts max depth          3
+[2026-12-01 21:56:04.343] [CoACD] [info] mcts nodes              20
+[2026-12-01 21:56:04.343] [CoACD] [info] mcts iterations         150
+[2026-12-01 21:56:04.343] [CoACD] [info] merge                   true
+[2026-12-01 21:56:04.343] [CoACD] [info] decimate                true
+[2026-12-01 21:56:04.343] [CoACD] [info] max_ch_vertex           60
+[2026-12-01 21:56:04.343] [CoACD] [info] extrude                 false
+[2026-12-01 21:56:04.343] [CoACD] [info] extrude margin          0.01
+[2026-12-01 21:56:04.343] [CoACD] [info] approximate mode        ch
+[2026-12-01 21:56:04.343] [CoACD] [info] seed                    0
+[2026-12-01 21:56:04.344] [CoACD] [info]  - Manifold Check
+[2026-12-01 21:56:04.372] [CoACD] [info] 	Unclosed mesh
+[2026-12-01 21:56:04.372] [CoACD] [info] Manifold Check Time: 0.027718s
+[2026-12-01 21:56:04.374] [CoACD] [info] Mesh Manifoldness: false
+[2026-12-01 21:56:04.376] [CoACD] [info]  - Preprocess
+[2026-12-01 21:56:04.376] [CoACD] [info] Preprocess resolution: 50
+[2026-12-01 21:56:04.453] [CoACD] [info] Preprocess Time: 0.987466s
+[2026-12-01 21:56:04.453] [CoACD] [info] # Points: 47428
+[2026-12-01 21:56:04.453] [CoACD] [info] # Triangles: 94852
+[2026-12-01 21:56:04.453] [CoACD] [info]  - Decomposition (MCTS)
+[2026-12-01 21:56:04.453] [CoACD] [info] iter 0 ---- waiting pool: 1
+[2026-12-01 21:56:04.454] [CoACD] [info] Processing [0.0%]
+[2026-12-01 21:56:04.642] [CoACD] [info] Processing [100.0%]
+[2026-12-01 21:56:04.642] [CoACD] [info]  - Merge Convex Hulls
+[2026-12-01 21:56:04.642] [CoACD] [info]  - Simplify Convex Hulls
+[2026-12-01 21:56:45.933] [CoACD] [info] Compute Time: 41.4797314919997s
+[2026-12-01 21:56:45.933] [CoACD] [info] # Convex Hulls: 1
+URDF generation complete!
+Copying URDF to dataset root <SimFoundry>/Data/wjr_fruit/s11_sim...
+Recording object metadata from URDF...
+
+Processing URDF complete! Final URDF located at:
+
+<SimFoundry>/Data/wjr_fruit/s11_sim/objects/orange_fruit/zoboci/urdf/zoboci_original_mirror.urdf
+
+Copied final URDF at <SimFoundry>/Data/wjr_fruit/s11_sim/objects/orange_fruit/zoboci/urdf/zoboci_original_mirror.urdf to <SimFoundry>/Data/wjr_fruit/s11_sim/objects/orange_fruit/zoboci/urdf/zoboci.urdf
+Computing inertias for given mass: 0.17 kg

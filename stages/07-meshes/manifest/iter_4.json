@@ -1,0 +1,8 @@
+{
+  "iter_idx": 4,
+  "mesh_name": "iter_4",
+  "input_img_path": "<SimFoundry>/Data/wjr_fruit/s6_upsample/upsampled/iter_4_transparent.png",
+  "shape_fpath": "<SimFoundry>/Data/wjr_fruit/s7_mesh/shape/hunyuan/iter_4_shape.obj",
+  "texture_fpath": "<SimFoundry>/Data/wjr_fruit/s7_mesh/textured_mesh/hunyuan/iter_4_mesh.glb",
+  "status": "finished"
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fruits · 第 11 阶段仿真资产</title>
+<style>
+:root{color-scheme:light;--paper:#f4f2e9;--card:#fffdf5;--ink:#252720;--muted:#5c6559;--line:#d6d3c8;--green:#255d48}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:1320px;margin:auto;padding:32px clamp(13px,4vw,46px) 52px}
+h1,h2,p,figure{margin:0}h1{font-size:clamp(28px,4.5vw,47px);line-height:1.2;letter-spacing:-.04em}h2{font-size:1.35rem}
+header p,figcaption,.small,dd small{color:var(--muted)}header p{margin-top:7px}
+nav,.tools,.links{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+nav{margin:17px 0 12px}
+button{cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:5px 11px;border-radius:5px;font:inherit}
+button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin:9px 0}
+.tools{gap:14px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.frame{display:block;position:relative;aspect-ratio:1;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#eae8de}
+.photo{background:repeating-conic-gradient(#d9d7cc 0 25%,#eeece2 0 50%) 0 0/19px 19px}
+.frame img,canvas{display:block;width:100%;height:100%;object-fit:contain}canvas{touch-action:none}
+.message{position:absolute;inset:0;display:grid;place-content:center;color:var(--muted);pointer-events:none}
+.message[hidden]{display:none}
+figcaption{margin-top:4px}figcaption strong{display:block;color:var(--ink)}
+dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0 6px}
+dl>div{border:1px solid var(--line);border-radius:6px;background:var(--card);padding:9px 11px}
+dt{color:var(--muted);font-size:.89rem}dd{margin:2px 0 0;font-weight:650;font-variant-numeric:tabular-nums}
+a{color:var(--green);text-underline-offset:3px}.links{margin:17px 0 7px}
+@media(max-width:680px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid figure:first-child{grid-column:1/-1}.grid .photo{max-width:220px}.tools{gap:6px}}
+@media(max-width:400px){dl{grid-template-columns:1fr}}
+</style>
+</head>
+<body><a href="../../index.html" style="display:inline-block;padding:.6rem 1rem;color:#157059">← 返回阶段目录</a>
+<main>
+<header><h1>Fruits · 第 11 阶段仿真资产</h1>
+<p>外观网格负责显示，碰撞壳负责判断两件物体在哪里碰到。拖动任一三维视图，可以同步旋转比较。</p></header>
+<nav id="object-buttons" aria-label="选择物体"></nav>
+<div class="row"><h2 id="title"></h2><div class="tools">
+<label><input id="mass-center" type="checkbox"> 显示质心</label>
+<label><input id="wireframe" type="checkbox"> 碰撞线框</label>
+<button id="reset" type="button">重置视角</button></div></div>
+<div class="grid">
+<figure><a id="source-link" class="frame photo"><img id="source" alt=""></a><figcaption><strong>输入照片</strong>第 6 阶段抠图，用于估计物理属性</figcaption></figure>
+<figure><div id="visual-view" class="frame"><canvas aria-label="仿真资产外观网格"></canvas><span class="message">正在加载模型</span></div><figcaption><strong>外观网格</strong><span id="visual-count"></span></figcaption></figure>
+<figure><div id="collision-view" class="frame"><canvas aria-label="仿真资产碰撞壳"></canvas><span class="message">正在加载模型</span></div><figcaption><strong>碰撞壳</strong><span id="collision-count"></span></figcaption></figure>
+</div>
+<dl>
+<div><dt>质量估值</dt><dd id="mass"></dd></div>
+<div><dt>桌面摩擦系数估值</dt><dd id="friction"></dd></div>
+<div><dt>网格外框尺寸</dt><dd id="extent"></dd></div>
+</dl>
+<p id="estimate"></p>
+<p class="small">质量和摩擦系数由 ChatGPT 参考照片和三维尺寸给出。碰撞壳由几何算法生成，不同颜色代表不同的凸壳。紫点是仿真引擎 PyBullet 读取的质心位置。</p>
+<p class="links"><a id="model-data">物体 URDF</a> · <a id="preview-data">外观和碰撞壳预览 GLB</a> · <a href="physical_estimates.json">估值记录</a> · <a href="stage_info.json">阶段记录</a> · <a href="logs/stage11.log">运行日志</a></p>
+</main>
+<script src="preview/stats.js"></script><script src="viewer.js"></script>
+</body></html>
+

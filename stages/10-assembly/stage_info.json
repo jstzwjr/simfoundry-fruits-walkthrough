@@ -1,0 +1,8 @@
+{
+    "rerun": true,
+    "out_dirname": "s10_compile",
+    "out_dir": "<SimFoundry>/Data/wjr_fruit/s10_compile",
+    "use_interactive_pose": false,
+    "interactive_suffix": "_2",
+    "success": true
+}

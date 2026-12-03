@@ -1,0 +1,86 @@
+[
+  {
+    "id": "iter_0",
+    "category": "yellow_pear",
+    "model": "tfwqyz",
+    "path": "objects/yellow_pear/tfwqyz/usd/tfwqyz.usd",
+    "collisions": 4,
+    "visualMeshes": 1,
+    "mass": 0.17000000178813934,
+    "textures": [
+      "yellow_pear_tfwqyz_link_textured_mesh_Kd.png",
+      "yellow_pear_tfwqyz_link_textured_mesh_Pm.png",
+      "yellow_pear_tfwqyz_link_textured_mesh_Pr.png"
+    ]
+  },
+  {
+    "id": "iter_1",
+    "category": "yellow_banana",
+    "model": "obpmqz",
+    "path": "objects/yellow_banana/obpmqz/usd/obpmqz.usd",
+    "collisions": 4,
+    "visualMeshes": 1,
+    "mass": 0.11999999731779099,
+    "textures": [
+      "yellow_banana_obpmqz_link_textured_mesh_Kd.png",
+      "yellow_banana_obpmqz_link_textured_mesh_Pm.png",
+      "yellow_banana_obpmqz_link_textured_mesh_Pr.png"
+    ]
+  },
+  {
+    "id": "iter_2",
+    "category": "orange_tray",
+    "model": "vyephz",
+    "path": "objects/orange_tray/vyephz/usd/vyephz.usd",
+    "collisions": 25,
+    "visualMeshes": 1,
+    "mass": 0.10000000149011612,
+    "textures": [
+      "orange_tray_vyephz_link_textured_mesh_Kd.png",
+      "orange_tray_vyephz_link_textured_mesh_Pm.png",
+      "orange_tray_vyephz_link_textured_mesh_Pr.png"
+    ]
+  },
+  {
+    "id": "iter_3",
+    "category": "red_apple",
+    "model": "ytzkfc",
+    "path": "objects/red_apple/ytzkfc/usd/ytzkfc.usd",
+    "collisions": 16,
+    "visualMeshes": 1,
+    "mass": 0.1599999964237213,
+    "textures": [
+      "red_apple_ytzkfc_link_textured_mesh_Kd.png",
+      "red_apple_ytzkfc_link_textured_mesh_Pm.png",
+      "red_apple_ytzkfc_link_textured_mesh_Pr.png"
+    ]
+  },
+  {
+    "id": "iter_4",
+    "category": "teal_tray",
+    "model": "vckzih",
+    "path": "objects/teal_tray/vckzih/usd/vckzih.usd",
+    "collisions": 21,
+    "visualMeshes": 1,
+    "mass": 0.11999999731779099,
+    "textures": [
+      "teal_tray_vckzih_link_textured_mesh_Kd.png",
+      "teal_tray_vckzih_link_textured_mesh_Pm.png",
+      "teal_tray_vckzih_link_textured_mesh_Pr.png"
+    ]
+  },
+  {
+    "id": "iter_5",
+    "category": "orange_fruit",
+    "model": "zoboci",
+    "path": "objects/orange_fruit/zoboci/usd/zoboci.usd",
+    "collisions": 1,
+    "visualMeshes": 1,
+    "mass": 0.17000000178813934,
+    "textures": [
+      "orange_fruit_zoboci_link_textured_mesh_Kd.png",
+      "orange_fruit_zoboci_link_textured_mesh_Pm.png",
+      "orange_fruit_zoboci_link_textured_mesh_Pr.png"
+    ]
+  }
+]

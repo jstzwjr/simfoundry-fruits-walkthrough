@@ -1,0 +1,21 @@
+读取同轮 FLUX 裁图与原始 DA3 数组 01 梨
+读取同轮 FLUX 裁图与原始 DA3 数组 02 香蕉
+读取同轮 FLUX 裁图与原始 DA3 数组 03 橙色托盘
+读取同轮 FLUX 裁图与原始 DA3 数组 04 红苹果
+读取同轮 FLUX 裁图与原始 DA3 数组 05 青色托盘
+读取同轮 FLUX 裁图与原始 DA3 数组 06 橙子
+Loading pretrained fmde from <模型目录>/Rain729/Prior-Depth-Anything/depth_anything_v2_vitl.pth...
+Freezing the decoder now.
+Freezing the encoder now.
+Loading checkpoint from <模型目录>/Rain729/Prior-Depth-Anything/prior_depth_anything_vitb.pth...
+/tmp/fruits-flux-pda.bWQBwmwI/source/prior_depth_anything/depth_completion.py:85: UserWarning: The geometric depth is provided by the user. 
+  warnings.warn("The geometric depth is provided by the user. ")
+/tmp/fruits-flux-pda.bWQBwmwI/source/prior_depth_anything/depth_completion.py:189: UserWarning: The depth prior is directly provided by the user. All the known points will cover the knn-scaled map.
+  warnings.warn(
+PDA 01 梨 2578 pixels 0.8111261129379272 m 0.826 s
+PDA 02 香蕉 2918 pixels 0.9014672040939331 m 0.206 s
+PDA 03 橙色托盘 9135 pixels 0.880246102809906 m 0.201 s
+PDA 04 红苹果 1975 pixels 0.9479721188545227 m 0.202 s
+PDA 05 青色托盘 5764 pixels 1.0471463203430176 m 0.199 s
+PDA 06 橙子 1639 pixels 1.06447434425354 m 0.203 s
+VALIDATED 6 rounds; model use and merge invariants verified

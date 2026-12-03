@@ -1,0 +1,38 @@
+{
+    "0": {
+        "category": "yellow_pear",
+        "model": "tfwqyz",
+        "name": "iter_0",
+        "friction": 0.4
+    },
+    "1": {
+        "category": "yellow_banana",
+        "model": "obpmqz",
+        "name": "iter_1",
+        "friction": 0.4
+    },
+    "2": {
+        "category": "orange_tray",
+        "model": "vyephz",
+        "name": "iter_2",
+        "friction": 0.3
+    },
+    "3": {
+        "category": "red_apple",
+        "model": "ytzkfc",
+        "name": "iter_3",
+        "friction": 0.4
+    },
+    "4": {
+        "category": "teal_tray",
+        "model": "vckzih",
+        "name": "iter_4",
+        "friction": 0.3
+    },
+    "5": {
+        "category": "orange_fruit",
+        "model": "zoboci",
+        "name": "iter_5",
+        "friction": 0.45
+    }
+}

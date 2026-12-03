@@ -1,0 +1,35 @@
+<?xml version="1.0" ?>
+<robot name="tfwqyz">
+    <link name="link_textured_mesh">
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="shape/visual/yellow_pear_tfwqyz_link_textured_mesh.obj" scale="1 1 1" />
+            </geometry>
+        </visual>
+        <collision name="link_textured_mesh_collision_0">
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="shape/collision/yellow_pear_tfwqyz_link_textured_mesh_collision_0.obj" scale="0.009333667538958756 0.007171883644716298 0.009617627711539789" />
+            </geometry>
+        </collision>
+        <collision name="link_textured_mesh_collision_1">
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="shape/collision/yellow_pear_tfwqyz_link_textured_mesh_collision_1.obj" scale="0.059379385757690986 0.05876643113997159 0.05951677814067539" />
+            </geometry>
+        </collision>
+        <collision name="link_textured_mesh_collision_2">
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="shape/collision/yellow_pear_tfwqyz_link_textured_mesh_collision_2.obj" scale="0.03407674532810129 0.03421852956159866 0.0171712228448829" />
+            </geometry>
+        </collision>
+        <collision name="link_textured_mesh_collision_3">
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="shape/collision/yellow_pear_tfwqyz_link_textured_mesh_collision_3.obj" scale="0.00647176728023981 0.005478773176442506 0.0028817555774907633" />
+            </geometry>
+        </collision>
+    </link>
+</robot>

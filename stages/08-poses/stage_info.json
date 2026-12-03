@@ -1,0 +1,22 @@
+{
+    "only_indices": null,
+    "rerun": true,
+    "out_dirname": "s8_pose",
+    "out_dir": "<SimFoundry>/Data/wjr_fruit/s8_pose",
+    "source_voxel_scale_factor": 0.25,
+    "voxel_size": 0.04,
+    "n_samples": 20,
+    "use_foundationpose": true,
+    "est_refine_iter": 5,
+    "object_indices": null,
+    "canonicalize_front": false,
+    "front_pick_model": "gemini-3.1-pro-preview",
+    "front_refine": true,
+    "front_yaw_snap": true,
+    "bake_fitted_tilt": "auto",
+    "min_tilt_deg": 10.0,
+    "max_tilt_deg": 80.0,
+    "tilt_consensus_deg": 20.0,
+    "resume_idx": 1,
+    "success": true
+}

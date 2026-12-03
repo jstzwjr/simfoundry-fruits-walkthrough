@@ -1,0 +1,157 @@
+{
+  "referenceFrame": 11,
+  "depthShape": [
+    252,
+    448
+  ],
+  "colorRangeM": [
+    0.7302879989147186,
+    1.435410392284393
+  ],
+  "rgbStrategy": "Reuse the six recorded SAM3 masks and locally composited RGB images",
+  "depthFill": "Prior Depth Anything v1.0 + DA3, local checkpoints",
+  "rounds": [
+    {
+      "round": 1,
+      "object": "梨",
+      "prompt": "yellow pear",
+      "score": 0.953125,
+      "maskPixels": 12297,
+      "holePixels": 2578,
+      "bbox_xyxy": [
+        664,
+        494,
+        783,
+        647
+      ],
+      "prefix": "rounds/01",
+      "holeMedianDa3M": 0.7596794366836548,
+      "holeMedianPlaneM": 0.8075401186943054,
+      "da3Seconds": 0.581,
+      "holeMedianAlignedM": 0.7935113906860352,
+      "holeMedianPdaM": 0.7946089506149292,
+      "pdaSeconds": 0.575,
+      "unchangedOutsideHole": true
+    },
+    {
+      "round": 2,
+      "object": "香蕉",
+      "prompt": "yellow banana",
+      "score": 0.9609375,
+      "maskPixels": 11570,
+      "holePixels": 2915,
+      "bbox_xyxy": [
+        428,
+        357,
+        548,
+        576
+      ],
+      "prefix": "rounds/02",
+      "holeMedianDa3M": 0.8954607844352722,
+      "holeMedianPlaneM": 0.897827684879303,
+      "da3Seconds": 0.147,
+      "holeMedianAlignedM": 0.891771674156189,
+      "holeMedianPdaM": 0.8927649855613708,
+      "pdaSeconds": 0.177,
+      "unchangedOutsideHole": true
+    },
+    {
+      "round": 3,
+      "object": "橙色托盘",
+      "prompt": "orange tray",
+      "score": 0.9609375,
+      "maskPixels": 58202,
+      "holePixels": 9135,
+      "bbox_xyxy": [
+        826,
+        290,
+        1126,
+        530
+      ],
+      "prefix": "rounds/03",
+      "holeMedianDa3M": 0.8573510646820068,
+      "holeMedianPlaneM": 0.8791380524635315,
+      "da3Seconds": 0.141,
+      "holeMedianAlignedM": 0.8782994151115417,
+      "holeMedianPdaM": 0.8785092830657959,
+      "pdaSeconds": 0.17,
+      "unchangedOutsideHole": true
+    },
+    {
+      "round": 4,
+      "object": "红苹果",
+      "prompt": "red apple",
+      "score": 0.9609375,
+      "maskPixels": 9177,
+      "holePixels": 1972,
+      "bbox_xyxy": [
+        653,
+        300,
+        761,
+        408
+      ],
+      "prefix": "rounds/04",
+      "holeMedianDa3M": 0.8930546641349792,
+      "holeMedianPlaneM": 0.9466031789779663,
+      "da3Seconds": 0.141,
+      "holeMedianAlignedM": 0.9444442987442017,
+      "holeMedianPdaM": 0.9463226795196533,
+      "pdaSeconds": 0.174,
+      "unchangedOutsideHole": true
+    },
+    {
+      "round": 5,
+      "object": "青色托盘",
+      "prompt": "teal tray",
+      "score": 0.92578125,
+      "maskPixels": 33659,
+      "holePixels": 5755,
+      "bbox_xyxy": [
+        179,
+        193,
+        435,
+        374
+      ],
+      "prefix": "rounds/05",
+      "holeMedianDa3M": 0.9702810645103455,
+      "holeMedianPlaneM": 1.059718132019043,
+      "da3Seconds": 0.141,
+      "holeMedianAlignedM": 1.056480884552002,
+      "holeMedianPdaM": 1.0585956573486328,
+      "pdaSeconds": 0.172,
+      "unchangedOutsideHole": true
+    },
+    {
+      "round": 6,
+      "object": "橙子",
+      "prompt": "orange fruit",
+      "score": 0.9609375,
+      "maskPixels": 7144,
+      "holePixels": 1634,
+      "bbox_xyxy": [
+        603,
+        173,
+        696,
+        269
+      ],
+      "prefix": "rounds/06",
+      "holeMedianDa3M": 0.8928134441375732,
+      "holeMedianPlaneM": 1.0607616901397705,
+      "da3Seconds": 0.142,
+      "holeMedianAlignedM": 1.0578093528747559,
+      "holeMedianPdaM": 1.0575199127197266,
+      "pdaSeconds": 0.174,
+      "unchangedOutsideHole": true
+    }
+  ],
+  "depthPrefix": "offline-depth",
+  "pdaAlignmentK": 5,
+  "da3InferenceResolution": 504,
+  "pdaWeightFiles": [
+    "depth_anything_v2_vitl.pth",
+    "prior_depth_anything_vitb.pth"
+  ],
+  "pdaFrozenForwardCalls": 0,
+  "da3PeakTorchGiB": 8.337,
+  "pdaPeakTorchGiB": 1.733
+}

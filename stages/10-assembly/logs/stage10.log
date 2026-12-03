@@ -1,0 +1,8 @@
+[2026-12-01 21:39:37][10_compile_scene.py:56][INFO] - Using ORIGINAL poses from: <SimFoundry>/Data/wjr_fruit/s8_pose/info
+[2026-12-01 21:39:37][10_compile_scene.py:61][INFO] - ============================================================
+[2026-12-01 21:39:37][10_compile_scene.py:62][INFO] - Starting scene compilation pipeline...
+[2026-12-01 21:39:37][10_compile_scene.py:63][INFO] - Output directory: <SimFoundry>/Data/wjr_fruit/s10_compile
+[2026-12-01 21:39:37][10_compile_scene.py:64][INFO] - ============================================================
+[2026-12-01 21:39:38][10_compile_scene.py:116][INFO] - ============================================================
+[2026-12-01 21:39:38][10_compile_scene.py:117][INFO] - Scene compilation complete!
+[2026-12-01 21:39:38][10_compile_scene.py:118][INFO] - ============================================================

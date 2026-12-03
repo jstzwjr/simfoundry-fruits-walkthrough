@@ -1,0 +1,66 @@
+{
+  "objects": [
+    "teal tray / turquoise tray / teal plate",
+    "orange fruit / whole orange / citrus orange",
+    "red apple / apple / red fruit apple",
+    "orange tray / orange plate / orange dish",
+    "yellow banana / banana / curved yellow banana",
+    "yellow pear / pear / golden pear"
+  ],
+  "detections": [
+    {
+      "name": "teal tray / turquoise tray / teal plate",
+      "box_2d": [
+        267,
+        140,
+        519,
+        340
+      ]
+    },
+    {
+      "name": "orange fruit / whole orange / citrus orange",
+      "box_2d": [
+        240,
+        471,
+        374,
+        545
+      ]
+    },
+    {
+      "name": "red apple / apple / red fruit apple",
+      "box_2d": [
+        417,
+        510,
+        567,
+        595
+      ]
+    },
+    {
+      "name": "orange tray / orange plate / orange dish",
+      "box_2d": [
+        403,
+        645,
+        736,
+        880
+      ]
+    },
+    {
+      "name": "yellow banana / banana / curved yellow banana",
+      "box_2d": [
+        496,
+        334,
+        800,
+        428
+      ]
+    },
+    {
+      "name": "yellow pear / pear / golden pear",
+      "box_2d": [
+        686,
+        519,
+        899,
+        612
+      ]
+    }
+  ]
+}

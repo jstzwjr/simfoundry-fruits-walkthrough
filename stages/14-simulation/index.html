@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fruits · 场景组装与高斯对照</title>
+<style>
+:root{color-scheme:light;--paper:#f4f2e9;--card:#fffdf5;--ink:#252720;--muted:#5c6559;--line:#d6d3c8;--green:#255d48}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:1320px;margin:auto;padding:29px clamp(13px,4vw,45px) 52px}h1,h2,p,figure{margin:0}h1{font-size:clamp(27px,5vw,48px);line-height:1.2;letter-spacing:-.04em}h2{font-size:1.35rem}
+header p,figcaption,small,#explanation{color:var(--muted)}p{margin-top:5px}section{margin-top:23px;padding-top:15px;border-top:1px solid var(--line)}
+.row,nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row{justify-content:space-between;margin:9px 0}
+button{cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:5px 11px;border-radius:5px;font:inherit}
+button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+#viewer{position:relative;width:100%;height:clamp(340px,61vh,660px);border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#f0eee7}
+#canvas{display:block;width:100%;height:100%;touch-action:none}#message{position:absolute;inset:0;display:grid;place-content:center;pointer-events:none}#message[hidden]{display:none}
+.grid{display:grid;gap:12px;grid-template-columns:1fr 1fr;margin:10px 0}
+figure{border:1px solid var(--line);border-radius:6px;background:var(--card);overflow:hidden}
+figure img,video{display:block;width:100%;height:auto}figcaption{padding:5px 9px}
+video{max-width:880px;border-radius:5px;margin-top:10px}
+a{color:var(--green)}
+@media(max-width:620px){.grid{grid-template-columns:1fr}}
+</style></head>
+<body><a href="../../index.html" style="display:inline-block;padding:.6rem 1rem;color:#157059">← 返回阶段目录</a><main>
+<header><h1>Fruits · 场景组装与 3DGS 对照</h1><p id="status">场景组装与 DA3 高斯渲染的过程结果。</p></header>
+<section><h2>Isaac Sim 6.1 原生 USD 组装预览</h2>
+<div class="row"><nav id="modes" aria-label="场景组装步骤">
+<button data-mode="support">支撑面</button><button data-mode="objects">六件物体</button><button data-mode="full">加入 Panda</button></nav>
+<nav><button id="top">俯视</button><button id="reset">重置视角</button></nav></div>
+<p id="explanation"></p>
+<div id="viewer"><canvas id="canvas" aria-label="从组装 USD 读取的机器人和水果"></canvas><p id="message">正在加载场景</p></div>
+<small>拖动旋转，滚轮缩放。浏览器从原生 USD 提取网格和变换，Franka 外观使用简化配色，关节采用资产默认姿态。</small>
+</section>
+<section><h2>Isaac Sim 6.1 实际渲染</h2>
+<p>用第 12 阶段保存的位姿摆放六件资产，再加入支撑面和 Panda。下面是模拟器直接渲染的画面。</p>
+<div class="grid">
+<figure><img src="isaac61/01_initial.png" alt="按第 12 阶段位姿摆放的物体与 Panda"><figcaption>载入初始位姿</figcaption></figure>
+<figure><img src="isaac61/02_after_physics.png" alt="播放模拟后的场景"><figcaption>播放物理模拟后</figcaption></figure>
+<figure><img src="isaac61/03_overhead.png" alt="从上方看到六件物体的摆放"><figcaption>俯视六件物体的摆放</figcaption></figure>
+</div>
+</section>
+<section><h2>原版第 14 阶段的运行结果</h2>
+<p>原脚本已执行到资产检查，报告六件 OmniGibson USD 缺失。用 Isaac Sim 5.1 补做时，RTX 渲染器启动就崩溃，因此没有生成 <code>reconstructed_og_scene.json</code>。上方是用第 13 阶段的原生 USD 和第 12 阶段的位姿组装的 6.1 场景。</p>
+</section>
+<section id="da3-gaussian"><h2>DA3 的高斯输出</h2><p>使用原视频的 15 帧，包含水果和托盘。左边是参考帧，右边是用同一相机位姿渲染的高斯结果。</p>
+<div class="grid"><figure><img src="gaussian/reference_11.png" alt="参考帧"><figcaption>参考帧</figcaption></figure>
+<figure><img src="gaussian/gaussian_same_view.png" alt="高斯渲染结果"><figcaption>DA3 高斯，同一视角</figcaption></figure></div>
+<video controls loop playsinline preload="metadata" src="gaussian/gaussian_sweep.mp4"></video>
+<p><small>视频共 49 帧，沿原始相机位姿插值。六件物体仍在高斯结果中，桌缘和部分物体轮廓出现模糊。</small></p></section>
+</main><script src="scene.js"></script><script src="viewer.js"></script></body></html>

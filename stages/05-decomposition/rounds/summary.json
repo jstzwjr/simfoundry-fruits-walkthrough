@@ -1,0 +1,117 @@
+{
+  "referenceFrame": 11,
+  "depthShape": [
+    252,
+    448
+  ],
+  "colorRangeM": [
+    0.7302879989147186,
+    1.435410392284393
+  ],
+  "rgbStrategy": "GPT background, local masked composition",
+  "depthFill": "Fitted desk plane, no Prior Depth Anything",
+  "rounds": [
+    {
+      "round": 1,
+      "object": "梨",
+      "prompt": "yellow pear",
+      "score": 0.953125,
+      "maskPixels": 12297,
+      "holePixels": 2578,
+      "bbox_xyxy": [
+        664,
+        494,
+        783,
+        647
+      ],
+      "prefix": "rounds/01",
+      "holeMedianDa3M": 0.7597157955169678,
+      "holeMedianPlaneM": 0.8075401186943054
+    },
+    {
+      "round": 2,
+      "object": "香蕉",
+      "prompt": "yellow banana",
+      "score": 0.9609375,
+      "maskPixels": 11570,
+      "holePixels": 2915,
+      "bbox_xyxy": [
+        428,
+        357,
+        548,
+        576
+      ],
+      "prefix": "rounds/02",
+      "holeMedianDa3M": 0.8953850865364075,
+      "holeMedianPlaneM": 0.897827684879303
+    },
+    {
+      "round": 3,
+      "object": "橙色托盘",
+      "prompt": "orange tray",
+      "score": 0.9609375,
+      "maskPixels": 58202,
+      "holePixels": 9135,
+      "bbox_xyxy": [
+        826,
+        290,
+        1126,
+        530
+      ],
+      "prefix": "rounds/03",
+      "holeMedianDa3M": 0.8573490977287292,
+      "holeMedianPlaneM": 0.8791380524635315
+    },
+    {
+      "round": 4,
+      "object": "红苹果",
+      "prompt": "red apple",
+      "score": 0.9609375,
+      "maskPixels": 9177,
+      "holePixels": 1972,
+      "bbox_xyxy": [
+        653,
+        300,
+        761,
+        408
+      ],
+      "prefix": "rounds/04",
+      "holeMedianDa3M": 0.8930655717849731,
+      "holeMedianPlaneM": 0.9466031789779663
+    },
+    {
+      "round": 5,
+      "object": "青色托盘",
+      "prompt": "teal tray",
+      "score": 0.92578125,
+      "maskPixels": 33659,
+      "holePixels": 5755,
+      "bbox_xyxy": [
+        179,
+        193,
+        435,
+        374
+      ],
+      "prefix": "rounds/05",
+      "holeMedianDa3M": 0.9702771902084351,
+      "holeMedianPlaneM": 1.059718132019043
+    },
+    {
+      "round": 6,
+      "object": "橙子",
+      "prompt": "orange fruit",
+      "score": 0.9609375,
+      "maskPixels": 7144,
+      "holePixels": 1634,
+      "bbox_xyxy": [
+        603,
+        173,
+        696,
+        269
+      ],
+      "prefix": "rounds/06",
+      "holeMedianDa3M": 0.8929151296615601,
+      "holeMedianPlaneM": 1.0607616901397705
+    }
+  ]
+}

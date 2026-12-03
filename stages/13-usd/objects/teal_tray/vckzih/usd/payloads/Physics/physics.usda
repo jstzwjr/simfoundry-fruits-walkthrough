@@ -1,0 +1,34 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "vckzih"
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    upAxis = "Z"
+)
+
+over "vckzih" (
+    prepend apiSchemas = ["PhysicsArticulationRootAPI", "NewtonArticulationRootAPI"]
+)
+{
+    bool newton:selfCollisionEnabled = 0
+
+    over "Geometry"
+    {
+        over "link_textured_mesh" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+        )
+        {
+            double[] newton:inertia = [0.0006495428834215957, 0.0003393557780928928, 0.0009717592535937422, -0.000002223757142732963, -0.0000031124441594776654, -8.965423084215649e-7]
+            point3f physics:centerOfMass = (-0.0024205612, 0.0010398681, -0.0071952445)
+            float3 physics:diagonalInertia = (0.0003393385, 0.00064952887, 0.0009717905)
+            float physics:mass = 0.12
+            quatf physics:principalAxes = (0.003910981, -0.70455176, 0.70963585, -0.002908087)
+        }
+    }
+}
+

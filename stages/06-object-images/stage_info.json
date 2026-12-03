@@ -1,0 +1,23 @@
+{
+    "rerun": true,
+    "out_dirname": "s6_upsample",
+    "out_dir": "<SimFoundry>/Data/wjr_fruit/s6_upsample",
+    "sam_conf_threshold": 0.1,
+    "model": "gpt",
+    "validity_model": "gemini",
+    "infill": false,
+    "check_valid": false,
+    "object_indices": null,
+    "remove_bg_max_side": 1024,
+    "include_invalid": true,
+    "success": true,
+    "image_model": "GPT Image via Codex native image editing",
+    "input_stage": "<SimFoundry>/Data/wjr_fruit/s5_scene/masked_object",
+    "background_model": "BRIA RMBG-2.0 ONNX (rembg bria-rmbg session on CPU)",
+    "background_weights": "<模型目录>/briaai/RMBG-2.0/onnx/model.onnx",
+    "visualization": "index.html",
+    "verification": {
+        "transparent_images": 6,
+        "stage7_discovered_mesh_jobs": 6
+    }
+}

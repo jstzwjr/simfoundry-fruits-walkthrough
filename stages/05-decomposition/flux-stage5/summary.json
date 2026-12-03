@@ -1,0 +1,222 @@
+{
+  "referenceFrame": 11,
+  "depthShape": [
+    252,
+    448
+  ],
+  "colorRangeM": [
+    0.7302879989147186,
+    1.435410392284393
+  ],
+  "imageModel": "FLUX.1-Kontext-dev",
+  "rgbStrategy": "sequential local edits of outlined or painted-over crops with feathered merge and SAM3 removal validation",
+  "fluxInputSize": [
+    640,
+    640
+  ],
+  "fluxSteps": 28,
+  "fluxDiffusersVersion": "0.36.0",
+  "fluxPeakAllocatedGiBIncludingSAM3": 4.97,
+  "priorDepthAnythingEnabled": false,
+  "depthFill": "DA3 direct fill; fitted desk plane alternative",
+  "rounds": [
+    {
+      "round": 1,
+      "object": "梨",
+      "prompt": "yellow pear",
+      "fluxPrompt": "Remove the yellow pear marked by the magenta outline, including its cast shadow, and erase the magenta outline. Fill the cleared area with the same wooden tabletop, matching nearby wood grain, perspective, lighting, and color. Preserve other objects, existing tape markings, camera viewpoint, and the rest of the image. Add no objects.",
+      "seed": 81,
+      "editGuide": "洋红色轮廓（复用相同输入的推理）",
+      "fluxOutputSize": [
+        1024,
+        1024
+      ],
+      "remainingMaskOverlap": 0.0,
+      "score": 0.953125,
+      "maskPixels": 12297,
+      "holePixels": 2578,
+      "bbox_xyxy": [
+        664,
+        494,
+        783,
+        647
+      ],
+      "cropBox": [
+        531,
+        336,
+        915,
+        720
+      ],
+      "prefix": "flux-stage5/01",
+      "rgbSeconds": 1.38,
+      "holeMedianDa3M": 0.7648162841796875,
+      "holeMedianPlaneM": 0.8075401186943054,
+      "unchangedOutsideHole": true
+    },
+    {
+      "round": 2,
+      "object": "香蕉",
+      "prompt": "yellow banana",
+      "fluxPrompt": "Restore the tabletop in the solid gray missing area. Replace the entire gray area with natural wood grain that continues the surrounding table, matching the perspective, wood color and illumination. Remove the gray patch and any remaining shadow. Keep surrounding objects, black tape markings and framing fixed.",
+      "seed": 182,
+      "editGuide": "灰色遮盖",
+      "fluxOutputSize": [
+        640,
+        640
+      ],
+      "remainingMaskOverlap": 0.0,
+      "score": 0.9609375,
+      "maskPixels": 11590,
+      "holePixels": 2918,
+      "bbox_xyxy": [
+        428,
+        357,
+        548,
+        576
+      ],
+      "cropBox": [
+        264,
+        242,
+        712,
+        690
+      ],
+      "prefix": "flux-stage5/02",
+      "rgbSeconds": 111.8,
+      "holeMedianDa3M": 0.907483696937561,
+      "holeMedianPlaneM": 0.8977184295654297,
+      "unchangedOutsideHole": true
+    },
+    {
+      "round": 3,
+      "object": "橙色托盘",
+      "prompt": "orange tray",
+      "fluxPrompt": "Restore the tabletop in the solid gray missing area. Replace the entire gray area with natural wood grain that continues the surrounding table, matching the perspective, wood color and illumination. Remove the gray patch and any remaining shadow. Keep surrounding objects, black tape markings and framing fixed.",
+      "seed": 183,
+      "editGuide": "灰色遮盖",
+      "fluxOutputSize": [
+        640,
+        640
+      ],
+      "remainingMaskOverlap": 0.0,
+      "score": 0.9609375,
+      "maskPixels": 58217,
+      "holePixels": 9135,
+      "bbox_xyxy": [
+        826,
+        290,
+        1127,
+        530
+      ],
+      "cropBox": [
+        663,
+        101,
+        1280,
+        718
+      ],
+      "prefix": "flux-stage5/03",
+      "rgbSeconds": 111.07,
+      "holeMedianDa3M": 0.8740146160125732,
+      "holeMedianPlaneM": 0.8790906667709351,
+      "unchangedOutsideHole": true
+    },
+    {
+      "round": 4,
+      "object": "红苹果",
+      "prompt": "red apple",
+      "fluxPrompt": "Restore the tabletop in the solid gray missing area. Replace the entire gray area with natural wood grain that continues the surrounding table, matching the perspective, wood color and illumination. Remove the gray patch and any remaining shadow. Keep surrounding objects, black tape markings and framing fixed.",
+      "seed": 184,
+      "editGuide": "灰色遮盖",
+      "fluxOutputSize": [
+        640,
+        640
+      ],
+      "remainingMaskOverlap": 0.0,
+      "score": 0.95703125,
+      "maskPixels": 9186,
+      "holePixels": 1975,
+      "bbox_xyxy": [
+        653,
+        301,
+        761,
+        408
+      ],
+      "cropBox": [
+        515,
+        162,
+        899,
+        546
+      ],
+      "prefix": "flux-stage5/04",
+      "rgbSeconds": 111.76,
+      "holeMedianDa3M": 0.9159449338912964,
+      "holeMedianPlaneM": 0.9464937448501587,
+      "unchangedOutsideHole": true
+    },
+    {
+      "round": 5,
+      "object": "青色托盘",
+      "prompt": "teal tray",
+      "fluxPrompt": "Restore the tabletop in the solid gray missing area. Replace the entire gray area with natural wood grain that continues the surrounding table, matching the perspective, wood color and illumination. Remove the gray patch and any remaining shadow. Keep surrounding objects, black tape markings and framing fixed.",
+      "seed": 185,
+      "editGuide": "灰色遮盖",
+      "fluxOutputSize": [
+        640,
+        640
+      ],
+      "remainingMaskOverlap": 0.0,
+      "score": 0.921875,
+      "maskPixels": 33708,
+      "holePixels": 5764,
+      "bbox_xyxy": [
+        179,
+        193,
+        435,
+        374
+      ],
+      "cropBox": [
+        45,
+        21,
+        569,
+        545
+      ],
+      "prefix": "flux-stage5/05",
+      "rgbSeconds": 112.54,
+      "holeMedianDa3M": 0.9467333555221558,
+      "holeMedianPlaneM": 1.059596300125122,
+      "unchangedOutsideHole": true
+    },
+    {
+      "round": 6,
+      "object": "橙子",
+      "prompt": "orange fruit",
+      "fluxPrompt": "Restore the tabletop in the solid gray missing area. Replace the entire gray area with natural wood grain that continues the surrounding table, matching the perspective, wood color and illumination. Remove the gray patch and any remaining shadow. Keep surrounding objects, black tape markings and framing fixed.",
+      "seed": 186,
+      "editGuide": "灰色遮盖",
+      "fluxOutputSize": [
+        640,
+        640
+      ],
+      "remainingMaskOverlap": 0.0,
+      "score": 0.94921875,
+      "maskPixels": 7199,
+      "holePixels": 1639,
+      "bbox_xyxy": [
+        603,
+        173,
+        697,
+        269
+      ],
+      "cropBox": [
+        458,
+        29,
+        842,
+        413
+      ],
+      "prefix": "flux-stage5/06",
+      "rgbSeconds": 112.28,
+      "holeMedianDa3M": 0.9075352549552917,
+      "holeMedianPlaneM": 1.0608991384506226,
+      "unchangedOutsideHole": true
+    }
+  ]
+}

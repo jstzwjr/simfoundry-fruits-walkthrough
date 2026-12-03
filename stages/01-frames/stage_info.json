@@ -1,0 +1,13 @@
+{
+    "rerun": true,
+    "single_image_input": false,
+    "out_dirname": "s1_video",
+    "out_dir": "<SimFoundry>/Data/wjr_fruit/s1_video",
+    "video_fpath": "<SimFoundry>/docs/assets/example_videos/Fruits.mp4",
+    "n_subsampled_frames": 15,
+    "splat_prep": false,
+    "mp4_fps": 12,
+    "target_w": null,
+    "target_h": null,
+    "success": true
+}

@@ -1,0 +1,7 @@
+{'id': 'iter_0', 'label': '梨', 'shiftMM': 1.0182310971454485, 'zMM': -25.088046999999996, 'rotationDeg': 1.2800369457898926, 'contacts': 2}
+{'id': 'iter_1', 'label': '香蕉', 'shiftMM': 1.4973749746172427, 'zMM': 3.8944129999999992, 'rotationDeg': 3.9722531260873506, 'contacts': 2}
+{'id': 'iter_2', 'label': '橙色托盘', 'shiftMM': 2.4172454578035842, 'zMM': -17.053561000000002, 'rotationDeg': 6.372716910876787, 'contacts': 11}
+{'id': 'iter_3', 'label': '红苹果', 'shiftMM': 0.5287313745561271, 'zMM': -18.344746, 'rotationDeg': 0.8982114855317314, 'contacts': 2}
+{'id': 'iter_4', 'label': '青色托盘', 'shiftMM': 2.9810439691901625, 'zMM': 0.9376229999999985, 'rotationDeg': 7.514161731874774, 'contacts': 4}
+{'id': 'iter_5', 'label': '橙子', 'shiftMM': 0.7277109509448089, 'zMM': -25.075591000000003, 'rotationDeg': 1.3672026251317078, 'contacts': 2}
+verified exact sampled final poses and visual mesh extents

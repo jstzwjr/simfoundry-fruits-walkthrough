@@ -1,0 +1,16 @@
+{
+    "rerun": true,
+    "out_dirname": "s2_da",
+    "out_dir": "<SimFoundry>/Data/wjr_fruit/s2_da",
+    "resolution": 448,
+    "frames_dir": null,
+    "chunk_threshold": 220,
+    "chunk_size": 220,
+    "overlap": 40,
+    "rerun_chunks": false,
+    "heavy_exports": false,
+    "success": true,
+    "backend": "da3",
+    "n_inputs": 15,
+    "backend_output_dir": "<SimFoundry>/Data/wjr_fruit/s2_da/da"
+}

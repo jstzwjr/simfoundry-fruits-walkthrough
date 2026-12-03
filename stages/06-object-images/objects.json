@@ -1,0 +1,164 @@
+[
+  {
+    "index": 0,
+    "id": "iter_0",
+    "label": "梨",
+    "name": "yellow pear",
+    "sourceSize": [
+      1280,
+      720
+    ],
+    "inputSize": [
+      360,
+      540
+    ],
+    "orientation": "portrait 2:3",
+    "objectExtent": [
+      286,
+      367
+    ],
+    "prompt": "Edit this photo to significantly increase the resolution, photorealistic, ultra-detailed, 8K, shot on a Canon EOS R5, F16, 89mm, sharp details. If necessary, rotate the camera view so that the isometric view is shown. The input is a crop of a yellow pear with its small dark stem and pear-shaped body. Make a faithful single-object reference for 3D reconstruction. Preserve the object's exact shape, proportions, colors, and material from the input photo. Keep the whole object inside the canvas in a centered portrait 2:3 composition, filling most of the frame with a margin all around it. Use a plain matte light gray studio background, even soft light, and a faint contact shadow. Show just the original single object. No text, props, stylization, or extra parts. Ignore any blank framing or padding in the reference and use a seamless gray canvas. Keep the subject clearly separated from the backdrop. No checkerboard.",
+    "outputSize": [
+      1024,
+      1536
+    ],
+    "foregroundShare": 0.37590662638346356,
+    "largestForegroundComponentShare": 1.0,
+    "rembgSeconds": 11.614
+  },
+  {
+    "index": 1,
+    "id": "iter_1",
+    "label": "香蕉",
+    "name": "yellow banana",
+    "sourceSize": [
+      1280,
+      720
+    ],
+    "inputSize": [
+      290,
+      436
+    ],
+    "orientation": "portrait 2:3",
+    "objectExtent": [
+      200,
+      362
+    ],
+    "prompt": "Edit this photo to significantly increase the resolution, photorealistic, ultra-detailed, 8K, shot on a Canon EOS R5, F16, 89mm, sharp details. If necessary, rotate the camera view so that the isometric view is shown. The input is a crop of one curved yellow banana with the original stem and tip. Make a faithful single-object reference for 3D reconstruction. Preserve the object's exact shape, proportions, colors, and material from the input photo. Keep the whole object inside the canvas in a centered portrait 2:3 composition, filling most of the frame with a margin all around it. Use a plain matte light gray studio background, even soft light, and a faint contact shadow. Show just the original single object. No text, props, stylization, or extra parts. Ignore any blank framing or padding in the reference and use a seamless gray canvas. Keep the subject clearly separated from the backdrop. No checkerboard.",
+    "outputSize": [
+      1024,
+      1536
+    ],
+    "foregroundShare": 0.25626500447591144,
+    "largestForegroundComponentShare": 1.0,
+    "rembgSeconds": 10.879
+  },
+  {
+    "index": 2,
+    "id": "iter_2",
+    "label": "橙色托盘",
+    "name": "orange tray",
+    "sourceSize": [
+      1280,
+      720
+    ],
+    "inputSize": [
+      481,
+      481
+    ],
+    "orientation": "square 1:1",
+    "objectExtent": [
+      401,
+      322
+    ],
+    "prompt": "Edit this photo to significantly increase the resolution, photorealistic, ultra-detailed, 8K, shot on a Canon EOS R5, F16, 89mm, sharp details. If necessary, rotate the camera view so that the isometric view is shown. The input is a crop of one bright orange, shallow plastic tray with four rounded corners and the original raised rim. Make a faithful single-object reference for 3D reconstruction. Preserve the object's exact shape, proportions, colors, and material from the input photo. Keep the whole object inside the canvas in a centered square 1:1 composition, filling most of the frame with a margin all around it. Use a plain matte light gray studio background, even soft light, and a faint contact shadow. Show just the original single object. No text, props, stylization, or extra parts. Ignore any blank framing or padding in the reference and use a seamless gray canvas. Keep the subject clearly separated from the backdrop. No checkerboard.",
+    "outputSize": [
+      1254,
+      1254
+    ],
+    "foregroundShare": 0.4315332880555746,
+    "largestForegroundComponentShare": 1.0,
+    "rembgSeconds": 10.744
+  },
+  {
+    "index": 3,
+    "id": "iter_3",
+    "label": "红苹果",
+    "name": "red apple",
+    "sourceSize": [
+      1280,
+      720
+    ],
+    "inputSize": [
+      438,
+      438
+    ],
+    "orientation": "square 1:1",
+    "objectExtent": [
+      364,
+      364
+    ],
+    "prompt": "Edit this photo to significantly increase the resolution, photorealistic, ultra-detailed, 8K, shot on a Canon EOS R5, F16, 89mm, sharp details. If necessary, rotate the camera view so that the isometric view is shown. The input is a crop of one round red apple with its small dark stem, natural reddish skin and pale speckles. Make a faithful single-object reference for 3D reconstruction. Preserve the object's exact shape, proportions, colors, and material from the input photo. Keep the whole object inside the canvas in a centered square 1:1 composition, filling most of the frame with a margin all around it. Use a plain matte light gray studio background, even soft light, and a faint contact shadow. Show just the original single object. No text, props, stylization, or extra parts. Ignore any blank framing or padding in the reference and use a seamless gray canvas. Keep the subject clearly separated from the backdrop. No checkerboard.",
+    "outputSize": [
+      1254,
+      1254
+    ],
+    "foregroundShare": 0.5419595094739894,
+    "largestForegroundComponentShare": 1.0,
+    "rembgSeconds": 10.635
+  },
+  {
+    "index": 4,
+    "id": "iter_4",
+    "label": "青色托盘",
+    "name": "teal tray",
+    "sourceSize": [
+      1280,
+      720
+    ],
+    "inputSize": [
+      579,
+      386
+    ],
+    "orientation": "landscape 3:2",
+    "objectExtent": [
+      424,
+      300
+    ],
+    "prompt": "Edit this photo to significantly increase the resolution, photorealistic, ultra-detailed, 8K, shot on a Canon EOS R5, F16, 89mm, sharp details. If necessary, rotate the camera view so that the isometric view is shown. The input is a crop of one turquoise teal, shallow plastic tray with four rounded corners and the original rounded raised rim. Make a faithful single-object reference for 3D reconstruction. Preserve the object's exact shape, proportions, colors, and material from the input photo. Keep the whole object inside the canvas in a centered landscape 3:2 composition, filling most of the frame with a margin all around it. Use a plain matte light gray studio background, even soft light, and a faint contact shadow. Show just the original single object. No text, props, stylization, or extra parts. Ignore any blank framing or padding in the reference and use a seamless gray canvas. Keep the subject clearly separated from the backdrop. No checkerboard.",
+    "outputSize": [
+      1536,
+      1024
+    ],
+    "foregroundShare": 0.44249534606933594,
+    "largestForegroundComponentShare": 1.0,
+    "rembgSeconds": 10.928
+  },
+  {
+    "index": 5,
+    "id": "iter_5",
+    "label": "橙子",
+    "name": "orange fruit",
+    "sourceSize": [
+      1280,
+      720
+    ],
+    "inputSize": [
+      438,
+      438
+    ],
+    "orientation": "square 1:1",
+    "objectExtent": [
+      352,
+      364
+    ],
+    "prompt": "Edit this photo to significantly increase the resolution, photorealistic, ultra-detailed, 8K, shot on a Canon EOS R5, F16, 89mm, sharp details. If necessary, rotate the camera view so that the isometric view is shown. The input is a crop of one small orange citrus fruit with its natural dimpled peel, whole and uncut. Make a faithful single-object reference for 3D reconstruction. Preserve the object's exact shape, proportions, colors, and material from the input photo. Keep the whole object inside the canvas in a centered square 1:1 composition, filling most of the frame with a margin all around it. Use a plain matte light gray studio background, even soft light, and a faint contact shadow. Show just the original single object. No text, props, stylization, or extra parts. Ignore any blank framing or padding in the reference and use a seamless gray canvas. Keep the subject clearly separated from the backdrop. No checkerboard.",
+    "outputSize": [
+      1254,
+      1254
+    ],
+    "foregroundShare": 0.5164570662556056,
+    "largestForegroundComponentShare": 1.0,
+    "rembgSeconds": 11.088
+  }
+]
